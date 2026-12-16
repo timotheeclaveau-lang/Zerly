@@ -1304,7 +1304,7 @@ html.booting #app{opacity:0}
 /* ================= données ================= */
 const SEED=/*SEED*/null;
 const KEY="finora.v2";
-const VERSION="10.1";
+const VERSION="10.1.1";
 const TYPES={dep:{l:"Dépense",s:-1},rem:{l:"Rémunération",s:1},tro:{l:"Transfert envoyé",s:-1},tri:{l:"Transfert reçu",s:1},plo:{l:"Placement envoyé",s:-1},pli:{l:"Placement récupéré",s:1}};
 const TYPE_FROM_LABEL={"Dépense":"dep","Rémunération":"rem","Transfert envoyé":"tro","Transfert reçu":"tri","Placement envoyé":"plo","Placement récupéré":"pli"};
 const KIND_OF={dep:"dep",rem:"rem",tro:"tr",tri:"tr",plo:"pl",pli:"pl"};
@@ -4171,12 +4171,16 @@ function recurring(){
   const g={};
   for(const o of S.ops){if(o.t!=="dep"&&o.t!=="rem")continue;const k=recKey(o.l);if(!k)continue;const id=o.t+"|"+o.a+"|"+k;(g[id]=g[id]||[]).push(o)}
   const out=[],t=todayISO(),hid=new Set(S.recHidden||[]);
+  // « Pas un abonnement » sur un paiement reconnu à son prix (ex. 21,60 €) : un prix proche reste retiré
+  const hidAmt={};for(const h of hid){const m=/^(.*)\|(\d+\.\d\d)$/.exec(h);if(m)(hidAmt[m[1]]=hidAmt[m[1]]||[]).push(+m[2])}
+  const hidNear=id=>{const m=/^(.*)\|(\d+\.\d\d)$/.exec(id);return !!(m&&(hidAmt[m[1]]||[]).some(v=>Math.abs(v-m[2])<=Math.max(1.5,v*.25)))};
   // les écarts entre les dates collent-ils à une période ? (un mois oublié dans l'import ne casse rien)
   const PER=[["w",7,1,2],["m",30.44,5,3],["q",91.3,9,2],["y",365.25,18,1]];
   const regular=L=>{const gaps=[];for(let i=1;i<L.length;i++){const x=daysBetween(L[i-1].d,L[i].d);if(x>0)gaps.push(x)}if(!gaps.length)return null;
     for(const [k,step,tol,maxR] of PER){let ok=0,one=0;for(const x of gaps){const r=Math.round(x/step);if(r>=1&&r<=maxR&&Math.abs(x-r*step)<=tol*r){ok++;if(r===1)one++}}
       if(ok>=Math.ceil(gaps.length*.75)&&one>=Math.max(1,Math.ceil(gaps.length*.5)))return {k,step:PER_STEP[k]}}return null};
   const push=(id,L,per,extra={})=>{
+    if(hid.has(id)||hidNear(id))return true; // retiré par toi (« Pas un abonnement ») : on ne le remet jamais, même si le prix bouge un peu
     const lo=L[L.length-1];if(daysBetween(lo.d,t)>per.step*(per.k==="y"?1.25:1.6)+5)return false; // arrêté
     const day=+lo.d.slice(8);let next=nextOf(per.k,lo.d,day),late=null;
     while(next<t){if(!late&&daysBetween(next,t)>5)late=next;next=nextOf(per.k,next,day)}
