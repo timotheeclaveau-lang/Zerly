@@ -803,9 +803,6 @@ html[data-theme="dark"] .badge{color:#000}
 .tool-hero .tbar{background:rgba(127,127,127,.3);margin-top:12px}
 .tool-hero:not(.c) .tbar i{background:var(--on-ink)}
 .tool-card{padding:14px 16px}
-.tool-lock{display:flex;align-items:center;gap:12px;width:100%;padding:16px;text-align:left;color:var(--text)}
-.tool-lock svg{width:20px;height:20px;flex:none;color:var(--text3)}
-.tool-lock b{display:block;font-size:15.5px}.tool-lock small{font-size:13px;color:var(--text2)}
 .fc-row{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:16px;padding:4px 0}
 .fc-row b{font-size:20px}.fc-row.s{font-size:14px;color:var(--text2)}
 .fc-row span{display:flex;align-items:center;gap:8px}.fc-row .num{white-space:nowrap;flex:none}.fc-row svg{width:16px;height:16px}
@@ -831,9 +828,7 @@ html[data-theme="dark"] .badge{color:#000}
 .rg-f{fill:none;stroke:var(--ink);stroke-width:10;stroke-linecap:round;transition:stroke-dasharray .8s var(--ease)}
 .rg-t{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
 .rg-t b{font-size:34px;font-weight:800;letter-spacing:-1px}.rg-t small{font-size:12.5px;color:var(--text2)}
-.sc-p .sp-t{flex:1;min-width:0;padding:12px 0}
 .sp-h{display:flex;justify-content:space-between;gap:8px}.sp-h b{font-size:15.5px;font-weight:600}.sp-h .num{font-size:14px;color:var(--text2)}
-.sc-p small{display:block;font-size:13px;color:var(--text2);line-height:1.4}
 .rbars{display:flex;align-items:flex-end;gap:6px;height:120px}
 .rb{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;height:100%}
 .rb-c{flex:1;width:100%;display:flex;align-items:flex-end}
@@ -861,11 +856,8 @@ html[data-theme="dark"] .badge{color:#000}
 .w52 button.on{background:var(--ink);color:var(--on-ink)}
 .tool-hero+.stats,.tool-hero+.group,.tool-hero+.card,.tool-hero+.sec{margin-top:16px}
 .rc-sort{margin-top:16px}.rc-when{display:block;font-size:11.5px;font-weight:600;color:var(--accent);text-align:right}
-.ch-mot{margin:16px 2px 0;padding:14px 16px;border-radius:16px;background:var(--gold-bg);color:var(--gold-t);font-weight:600;font-size:15px;line-height:1.45;text-align:center}
-.ch-exp{font-size:14.5px;line-height:1.5;color:var(--text2);margin:0 2px}
 .goal.press{cursor:pointer}.goal .gl-top>.i{width:16px;height:16px;color:var(--text3);flex:none}
 .sim-info{display:flex;gap:10px;align-items:flex-start;margin:14px 0 12px;padding:13px 14px;border-radius:16px;background:var(--fill);font-size:14px;line-height:1.45;color:var(--text2);animation:wrIn .35s var(--ease)}.sim-info>svg{width:18px;height:18px;flex:none;margin-top:1px;color:var(--text)}.sim-info b{display:block;color:var(--text);margin-bottom:2px}
-.txs{background:var(--card);border-radius:20px;box-shadow:var(--card-shadow);margin-top:12px;overflow:hidden}
 .txs-h{width:100%;display:flex;align-items:center;gap:12px;padding:16px 16px;text-align:left;color:var(--text)}.txs-h>.i:first-child{width:21px;height:21px}
 .txs-t{flex:1;font-size:16.5px;font-weight:650}.txs-n{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:700;color:var(--text2);background:var(--fill);padding:4px 9px;border-radius:11px}.txs-n.ok{background:var(--ink);color:var(--on-ink)}.txs-n .i{width:12px;height:12px;stroke-width:2.6}
 .txs-c{width:16px;height:16px;color:var(--text3);transform:rotate(90deg);transition:transform .3s var(--ease)}.txs.open .txs-c{transform:rotate(-90deg)}
@@ -875,30 +867,16 @@ html[data-theme="dark"] .badge{color:#000}
 .txs.done:not(.open) .txs-h>.i:first-child{color:var(--text2)}
 .tx-row{flex-wrap:wrap;gap:0}.tx-hit{display:flex;gap:12px;flex:1;min-width:0;align-items:flex-start;text-align:left;color:inherit;padding:0}.tx-hit:disabled{cursor:default}.tx-row.locked .tx-hit{opacity:.5}
 .tx-clip{flex:none;width:34px;height:34px;margin:-4px -4px 0 6px;border-radius:17px;display:grid;place-items:center;color:var(--text2)}.tx-clip .i{width:17px;height:17px}.tx-clip:active{background:var(--fill2)}
-.tx-files{display:flex;flex-wrap:wrap;gap:6px;width:100%;padding-left:38px;margin-top:6px}
 .tx-file{display:inline-flex;align-items:center;gap:4px;height:24px;padding:0 9px;border-radius:12px;font-size:12px;font-weight:650;background:var(--gold-bg);color:var(--gold-t);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;cursor:pointer}.tx-file .i{width:12px;height:12px;flex:none}
-.tx-row small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.tx-z{display:block;font-style:normal;font-size:12.5px;font-weight:650;color:var(--text);margin-top:3px}
-.tx-wrap{white-space:normal}.tx-wrap small{white-space:normal}
 .tx-tips p{display:flex;gap:10px;align-items:flex-start;margin:0 0 8px;font-size:14px;line-height:1.4;color:var(--text2)}.tx-tips .i{width:16px;height:16px;flex:none;margin-top:2px;color:var(--gold-t)}
-.tx-skip{display:block;margin:12px auto 0;font-size:14px;font-weight:600;color:var(--text2);text-decoration:underline;text-underline-offset:3px}
 .txd-row{display:flex;align-items:center;gap:12px;width:100%;margin-top:8px;padding:12px 16px;border-radius:16px;background:var(--card);text-align:left;color:var(--text)}.txd-row>.i{width:18px;height:18px;color:var(--gold-t);flex:none}
-.txd-row span{flex:1;min-width:0}.txd-row b{display:block;font-size:15px}.txd-row small{display:block;font-size:13px;color:var(--text2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.txd-row em{font-style:normal;font-size:13px;font-weight:650;color:var(--text2)}
 .tx-next{display:flex;gap:8px;align-items:flex-start;margin:14px 4px 0;font-size:13.5px;line-height:1.4;color:var(--text3)}.tx-next .i{width:14px;height:14px;flex:none;margin-top:2px}
-.tx-help{margin-top:20px;padding:14px 16px;border-radius:18px;background:var(--fill);display:flex;flex-wrap:wrap;gap:8px;align-items:center}.tx-help b{width:100%;font-size:15px}
 .tx-help a{display:inline-flex;align-items:center;gap:5px;height:32px;padding:0 12px;border-radius:16px;background:var(--card);color:var(--text);font-size:13.5px;font-weight:600;text-decoration:none}.tx-help a .i{width:14px;height:14px}.tx-help small{width:100%;font-size:12.5px;color:var(--text2)}
 .tx-years{margin:0 -18px 4px;padding:0 18px}.tx-row .ck{white-space:normal;line-height:1.3}.tx-years .chip small{font-weight:500;opacity:.75}
-.tx-hero{text-align:left}.tx-hk{display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:650;opacity:.75}.tx-pc{display:flex;align-items:center;gap:6px}.tx-pc b{font-size:13px}
-.tx-ring{width:26px;height:26px;transform:rotate(-90deg)}.tx-ring circle{fill:none;stroke:currentColor;stroke-width:5;opacity:.18}.tx-ring circle+circle{opacity:1;stroke-linecap:round;transition:stroke-dasharray .5s var(--ease)}
-.tx-ht{font-size:23px;font-weight:750;letter-spacing:-.02em;line-height:1.2;margin:8px 0 4px}
 .tx-go{margin-top:14px;display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 16px;border-radius:19px;background:var(--bg);color:var(--text);font-weight:650;font-size:15px}.tx-go .i{width:15px;height:15px}
-.tx-f{flex:none;min-width:74px;font-size:12.5px;font-weight:750;padding:5px 8px;border-radius:9px;background:var(--ink);color:var(--on-ink);text-align:center;align-self:flex-start;margin-top:2px}
 .tx-me{background:var(--gold-bg)}.tx-me .ck,.tx-me .cv{color:var(--gold-t);font-weight:700}
 .tx-steps .cell{align-items:flex-start;padding-top:12px;padding-bottom:12px}.tx-n{width:26px;height:26px;border-radius:13px;background:var(--fill2);display:grid;place-items:center;font-size:13px;font-weight:700;flex:none}.tx-n.on{background:var(--ink);color:var(--on-ink)}.tx-n .i{width:14px;height:14px}
-.tx-steps small{white-space:normal;line-height:1.4}.tx-steps small b{display:block;color:var(--text);margin-top:3px}
-.tx-link{display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;margin-top:14px}
-.as-note{font-size:12px;line-height:1.45;color:var(--text3);text-align:center;margin:10px 6px 0}
 #botBox{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,20px);z-index:9999;opacity:0;pointer-events:none;transition:opacity .3s var(--ease),transform .3s var(--ease)}#botBox.on{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
-.lock-card{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:16px;color:var(--text)}.lock-card>svg{width:20px;height:20px;flex:none;color:var(--text2)}.lock-card span{flex:1;display:flex;flex-direction:column;gap:2px}.lock-card small{font-size:13px;color:var(--text2)}
 .crop{display:flex;justify-content:center}.crop-v{position:relative;width:260px;height:260px;border-radius:50%;overflow:hidden;margin:4px auto 6px;touch-action:none;background:var(--fill);box-shadow:0 0 0 3px var(--card),0 0 0 4.5px var(--sep);cursor:grab}
 .crop-v img{position:absolute;left:50%;top:50%;max-width:none;user-select:none;-webkit-user-select:none;pointer-events:none}
 .crop-z{display:flex;align-items:center;gap:10px;margin:10px 4px 14px}.crop-z input{flex:1;accent-color:var(--ink)}.crop-z .i{width:18px;height:18px;color:var(--text2)}
@@ -1003,10 +981,6 @@ html[data-theme="dark"]{--gold-t:#D2A86A;--gold-bg:rgba(196,154,94,.14)}
 .expl{font-size:15px;line-height:1.45;color:var(--text2);margin:-2px 2px 14px}
 .mtile.locked{background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(135deg,var(--gold1),var(--gold2) 55%,var(--gold1)) border-box;border:1.5px solid transparent}
 .mtile.locked .mt-ic{opacity:1;background:var(--gold-bg);color:var(--gold-t)}
-.gold-b{display:inline-flex;align-items:center;gap:4px;margin-top:2px;padding:3px 8px;border-radius:8px;font-size:11.5px;font-weight:800;letter-spacing:.2px;color:#18231A;background:linear-gradient(135deg,var(--gold1),var(--gold2))}
-.gold-b svg{width:11px;height:11px}
-.tool-lock{background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(135deg,var(--gold1),var(--gold2)) border-box;border:1.5px solid transparent}
-.tool-lock>svg{color:var(--gold-t)!important}.tool-lock .gold-b{margin-left:auto}
 .rm-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .rm-acts .rm-act{margin-top:0}
 .rm-ok{display:inline-flex;align-items:center;gap:5px;height:32px;padding:0 12px;border-radius:16px;background:var(--fill);font-size:13.5px;font-weight:650;color:var(--text2)}
@@ -1026,19 +1000,10 @@ html[data-theme="light"] .sh-bal.pos b{color:var(--pos)}html[data-theme="light"]
 .sh-g small{font-size:13px;color:var(--text3)}
 .sh-mem{padding:6px 16px}.sh-m{display:flex;align-items:center;gap:12px;padding:10px 0}.sh-m+.sh-m{border-top:.5px solid var(--sep)}
 .sh-m .num{font-weight:700;font-size:16px}
-.sh-inv{display:flex;align-items:center;gap:12px;padding:14px 16px;margin-bottom:10px}
 .sh-inv .ic{width:38px;height:38px;border-radius:12px;background:var(--fill);display:grid;place-items:center;flex:none}.sh-inv .ic svg{width:19px;height:19px}
-.sh-inv div{flex:1;min-width:0}.sh-inv b{display:block}.sh-inv small{color:var(--text2);font-size:13px}
 .sh-pl .chip,.sh-it .subx{flex:none}
 .ghost.danger{color:var(--neg)}
-.tx-l{padding:4px 16px}
-.tx{display:flex;gap:12px;padding:13px 0}.tx+.tx{border-top:.5px solid var(--sep)}
-.tx>svg{width:21px;height:21px;color:var(--text2);flex:none;margin-top:2px}
-.tx-b{flex:1;min-width:0}.tx-h{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.tx-h>:last-child{white-space:nowrap;flex:none}
 .tx-h b{font-size:15.5px;font-weight:650}.tx-h .num{font-size:17px;font-weight:800}
-.tx-e{font-size:14px;font-weight:650;color:var(--pos);margin-top:2px}html[data-theme="light"] .tx-e{color:var(--pos)}
-.tx small{display:block;font-size:13px;color:var(--text2);line-height:1.4;margin-top:3px}
-.tx-c{display:inline-block;font-weight:700;color:var(--text);background:var(--fill);border-radius:6px;padding:1px 6px;margin-right:6px}
 #lockScr.setup{z-index:60}
 .lk-x{position:absolute;top:calc(var(--safe-t) + 14px);right:18px;height:36px;padding:0 4px;font-size:16px;font-weight:600;color:var(--text)}
 .lk-ic{width:52px;height:52px;border-radius:17px;background:var(--fill);display:grid;place-items:center;margin-bottom:10px}.lk-ic svg{width:24px;height:24px}
@@ -1054,7 +1019,6 @@ html[data-theme="light"] .sh-bal.pos b{color:var(--pos)}html[data-theme="light"]
 .rm-ok.go{background:var(--ink);color:var(--on-ink)}
 .tool-hero.gold{background:linear-gradient(135deg,#B08245,#8B6530 60%,#A07440);color:#F2EFE9}
 .tool-hero.gold .th-k,.tool-hero.gold .th-s{opacity:.85}
-.au-cgu a{font-weight:600}
 #onb{position:fixed;inset:0;z-index:37;background:var(--bg);color:var(--text);display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .4s}
 #onb.open{opacity:1}#onb.out{opacity:0;pointer-events:none}
 .ob-w{width:100%;max-width:420px;padding:calc(var(--safe-t) + 20px) 22px calc(var(--safe-b) + 24px);display:flex;flex-direction:column;min-height:100%;justify-content:center}
@@ -1157,7 +1121,6 @@ html[data-theme="dark"] .dr-panel{background:var(--sheet-bg);box-shadow:.5px 0 0
 .dr-v{font-size:14px;color:var(--text2)}
 .dr-badge{min-width:20px;height:20px;padding:0 6px;border-radius:10px;background:var(--warn);color:#fff;font-size:11.5px;font-weight:800;display:grid;place-items:center}
 .dr-it.soft{color:var(--text2)}.dr-it.soft>svg{opacity:.6}
-.gold-p{font-size:11px;font-weight:800;color:var(--gold-t);background:var(--gold-bg);border-radius:7px;padding:3px 7px}
 .dr-me{display:flex;align-items:center;gap:12px;margin:0 10px calc(var(--safe-b) + 10px);padding:12px;border-radius:18px;background:var(--card);box-shadow:var(--card-shadow);text-align:left;color:var(--text)}
 .dr-me .avatar{width:42px;height:42px;flex:none}
 .dr-me>svg{width:16px;height:16px;color:var(--text3)}
@@ -1341,7 +1304,7 @@ html.booting #app{opacity:0}
 /* ================= données ================= */
 const SEED=/*SEED*/null;
 const KEY="finora.v2";
-const VERSION="10.0.1";
+const VERSION="10.1";
 const TYPES={dep:{l:"Dépense",s:-1},rem:{l:"Rémunération",s:1},tro:{l:"Transfert envoyé",s:-1},tri:{l:"Transfert reçu",s:1},plo:{l:"Placement envoyé",s:-1},pli:{l:"Placement récupéré",s:1}};
 const TYPE_FROM_LABEL={"Dépense":"dep","Rémunération":"rem","Transfert envoyé":"tro","Transfert reçu":"tri","Placement envoyé":"plo","Placement récupéré":"pli"};
 const KIND_OF={dep:"dep",rem:"rem",tro:"tr",tri:"tr",plo:"pl",pli:"pl"};
@@ -3262,11 +3225,6 @@ function insights0(){
   if(tis.length>4)add("todo","swap",`${tis.length-4} autre${tis.length>5?"s":""} virement${tis.length>5?"s":""} à vérifier`,`Regarde les transferts dans l'onglet Opérations.`,{l:"Voir les transferts",fn:()=>{opsFilter.type="tr";opsFilter.acc="all";go(PG.ops)}});
   const lb=S.lastBackup?Math.round((pd(todayISO())-pd(S.lastBackup))/864e5):null;
   if(S.ops.length&&(lb==null||lb>30))add("todo","down",lb==null?"Fais ta première sauvegarde":"Pense à refaire une sauvegarde",lb==null?"Tes données ne sont que sur ce téléphone : une sauvegarde te protège si tu le perds ou le changes.":`Ta dernière sauvegarde date de ${lb} jours.`,{l:"Sauvegarder",fn:backup});
-  // impôts : un rappel tant que la déclaration n'est pas signée (2 semaines avant l'ouverture → date limite)
-  {const TY=taxYear(),TD=taxDates(TY),dl=taxDeadline(TY),tst=((S.tax||{})[TY])||{},t0=todayISO();
-    if(!(tst.steps&&tst.steps.signer)&&t0>=addDays(TD.ouverture,-14)&&t0<=dl){const left=daysBetween(t0,dl);
-      add("todo","file",t0<TD.ouverture?`Impôts : la déclaration ouvre le ${dayMonth(TD.ouverture)}`:`Impôts : ${left?`plus que ${plural(left,"jour")}`:"c'est le dernier jour"} pour déclarer`,
-        t0<TD.ouverture?"Rassemble tes documents dès maintenant avec Zerly : tu seras prêt le jour J.":`Date limite : ${longDate(dl)}. Zerly t'accompagne étape par étape.`,{l:"Mes impôts",fn:()=>openTool("taxes")},"tax:decl")}}
   // --- attention
   for(const a of S.accounts){const b=balance(a.id);
     if(b<0)add("warn","alert",`${a.name} est à découvert`,`Solde : ${eur(b)}. Un transfert depuis un autre compte peut t'éviter des frais.`,{l:"Voir le compte",fn:()=>openAccountPage(a.id)},"neg:"+a.id);
@@ -3853,9 +3811,9 @@ function renderProfile(){
       <div class="tile"><div class="v num">${S.accounts.length}</div><div class="k">comptes</div></div>
       <div class="tile"><div class="v num">${Math.round(totalBalance()).toLocaleString("fr-FR").replace(/ | /g," ")} €</div><div class="k">au total</div></div>
     </div>
-    <div class="sec">Sécurité</div>
-    <div class="group"><button class="cell" id="pMenu">${icon("list")}<span class="ck">Menu</span><span class="cv">${(S.settings.hideTools||[]).length?plural((S.settings.hideTools||[]).length,"menu")+" caché"+((S.settings.hideTools||[]).length>1?"s":""):"Tout affiché"}${icon("chev")}</span></button></div>
-    <div class="group"><button class="cell" id="pNotif">${icon("bell")}<span class="ck">Notifications</span><span class="cv">${notifOn()?"Activées · "+nset().hour+" h":"Désactivées"}${icon("chev")}</span></button><button class="cell" id="pLock">${icon("lock")}<span class="ck">Verrouillage</span><span class="cv">${S.lock&&S.lock.on?(S.lock.cred?"Face ID et code":"Code"):"Désactivé"}${icon("chev")}</span></button>
+    <div class="sec">Préférences</div>
+    <div class="group"><button class="cell" id="pMenu">${icon("list")}<span class="ck">Menu</span><span class="cv">${(S.settings.hideTools||[]).length?plural((S.settings.hideTools||[]).length,"menu")+" caché"+((S.settings.hideTools||[]).length>1?"s":""):"Tout affiché"}${icon("chev")}</span></button>
+      <button class="cell" id="pNotif">${icon("bell")}<span class="ck">Notifications</span><span class="cv">${notifOn()?"Activées · "+nset().hour+" h":"Désactivées"}${icon("chev")}</span></button><button class="cell" id="pLock">${icon("lock")}<span class="ck">Verrouillage</span><span class="cv">${S.lock&&S.lock.on?(S.lock.cred?"Face ID et code":"Code"):"Désactivé"}${icon("chev")}</span></button>
       <button class="cell" id="pCur">${icon("coins")}<span class="ck">Monnaie</span><span class="cv">${BASE()} · ${esc(BSYM())}${icon("chev")}</span></button></div>
     <div class="sec">Apparence</div>
     <div class="themes" id="pThemes">${[["auto","Automatique","a"],["light","Clair","l"],["dark","Sombre","d"]].map(([k,l,c])=>`<button class="th ${st.theme===k?"on":""}" data-th="${k}">${c==="a"?`<span class="pv a"><span class="pv l"><i></i><i></i><i></i><i></i></span><span class="pv d"><i></i><i></i><i></i><i></i></span></span>`:`<span class="pv ${c}"><i></i><i></i><i></i><i></i></span>`}${l}<span class="rd">${icon("check")}</span></button>`).join("")}</div>
@@ -4356,7 +4314,6 @@ function toolInsights(add){
       const hist=S.ops.filter(x=>x!==o&&x.t==="dep"&&x.a===o.a&&keyOf(x.l)===k).map(x=>x.m);
       if(hist.length>=3){const m=median(hist);if(o.m>=Math.max(20,m*3)){add("warn","spark","Dépense inhabituelle",`${eurAbs(o.m)} chez ${nameOf(o.l)} ${onDate(o.d)} : d'habitude, c'est plutôt ${eurAbs(m)}. Vérifie que c'est normal.`,{l:"Voir l'opération",fn:()=>openOp(o.id)},"op:"+o.id);n++}}}
   }
-  for(const d of S.docs||[]){if(!d.warranty)continue;const left=daysBetween(t,d.warranty);if(left>=0&&left<=30)add("todo","shield",`Garantie bientôt finie`,`« ${docTitle(d)} » n'est plus garanti après ${onDate(d.warranty)}. Si quelque chose ne marche pas, c'est le moment.`,{l:"Voir la facture",fn:()=>openDoc(d.id)})}
   for(const g of S.goals||[]){const left=g.target-(g.saved||0);if(left>0&&g.date&&daysBetween(t,g.date)<=31&&daysBetween(t,g.date)>=0)add("tip","target",`Objectif « ${g.name} » bientôt`,`Il manque ${eurTile(left)} d'ici ${onDate(g.date)}.`,{l:"Voir mes objectifs",fn:()=>openTool("goals")})}
 }
 /* ================= page Menu ================= */
@@ -4367,22 +4324,18 @@ const TOOLS={
   calendar:{n:"Calendrier",ic:"cal",f:"calendar",d:"Paiements à venir"},
   recurring:{n:"Abonnements",ic:"repeat",f:"recurring",d:"Trouvés tout seuls"},
   goals:{n:"Objectifs",ic:"target",f:"goals"},
-  challenges:{n:"Défis",ic:"flag",f:"challenges"},
   worth:{n:"Patrimoine",ic:"gem",f:"worth"},
   loans:{n:"Prêts",ic:"bank",f:"loans",d:"Tes crédits en cours"},
-  score:{n:"Score santé",ic:"star",f:"score"},
   wrapM:{n:"Bilan du mois",ic:"spark",f:"wrapped"},
   wrapY:{n:"Bilan de l'année",ic:"spark",f:"wrapped"},
   report:{n:"Rapport PDF",ic:"print",f:"report"},
   rules:{n:"Règles",ic:"repeat",f:"rules",d:"Rangement automatique"},
   tags:{n:"Étiquettes",ic:"tag",f:"tags"},
   shared:{n:"Dépenses partagées",ic:"users",f:"shared"},
-  warranty:{n:"Garanties",ic:"shield",f:"warranty"},
-  taxes:{n:"Mes impôts",ic:"file",f:"taxes"},
   sim:{n:"Simulateurs",ic:"calc",f:"sim"},
   lock:{n:"Verrouillage",ic:"lock",f:null,d:"Face ID ou code"},
   settings:{n:"Paramètres",ic:"gear",f:null}};
-const MENU_GROUPS=[["Au quotidien",["month","budgets","calendar","recurring"]],["Épargne et objectifs",["goals","challenges","worth","loans","sim"]],["Analyses",["score","wrapM","wrapY","report"]],["Outils",["rules","tags","shared","warranty","taxes"]],["Compte",["settings"]]];
+const MENU_GROUPS=[["Au quotidien",["month","budgets","calendar","recurring"]],["Épargne et objectifs",["goals","worth","loans","sim"]],["Analyses",["wrapM","wrapY","report"]],["Outils",["rules","tags","shared"]],["Compte",["settings"]]];
 function toolSub(k){try{
   if(k==="remind"){const n=remindCount();return n?`${n} à voir`:"Tout est en ordre"}
   if(k==="month"&&S.accounts.length){const p=monthPlan();return `${eurTile(p.perDay)} par jour`}
@@ -4390,7 +4343,6 @@ function toolSub(k){try{
   if(k==="recurring"){const r=recurring().filter(x=>x.t==="dep");return r.length?`${eurTile(r.reduce((s,x)=>s+x.year,0)/12)} par mois`:"Aucun trouvé"}
   if(k==="calendar"){const r=recurring().filter(x=>daysBetween(todayISO(),x.next)<=7);return r.length?`${r.length} cette semaine`:"Rien cette semaine"}
   if(k==="goals"){const g=S.goals||[];return g.length?plural(g.length,"objectif"):"À créer"}
-  if(k==="score")return scoreData().total+" / 100";
   if(k==="worth")return eurTile(worthNow());
   if(k==="loans"){const L=(S.loans||[]).map(loanCalc).filter(c=>!c.done);return L.length?`${eurTile(L.reduce((s,c)=>s+c.capLeft,0))} à rembourser`:(S.loans||[]).length?"Tout est remboursé":"Ajoute un prêt"}
   
@@ -4439,7 +4391,7 @@ function openDrawer(){cancelAnimationFrame(DRW.raf);cancelAnimationFrame(DRW.fr)
 const drawerClean=()=>{cancelAnimationFrame(DRW.raf);cancelAnimationFrame(DRW.fr);DRW.raf=DRW.fr=0;DRW.tg=null;const pn=$("menu"),sc=$("drawer").querySelector(".dr-scrim");pn.style.transform="";pn.style.transition="";sc.style.opacity="";sc.style.transition=""};
 function closeDrawer(){const d=$("drawer");drawerClean();DRW.q=0;d.classList.remove("open","dragging");d.setAttribute("aria-hidden","true");document.body.classList.remove("dr-on")}
 document.addEventListener("click",e=>{
-  const ch=e.target.closest("#home [data-chal]");if(ch){openChallenge(ch.dataset.chal);return}});
+  });
 document.addEventListener("click",e=>{if(e.target.closest("[data-home]")){closeAllPush();closeDrawer();if(cur!==PG.home){NAVFWD.length=0;NAVBACK.length=0;NAVDIR=-1;go(PG.home,true)}return}if(e.target.closest("[data-menu]")){openDrawer();return}if(e.target.closest("#drawer .dr-scrim")&&!DRW.moved)closeDrawer()});
 $("fab").onclick=()=>{F=null;resetForm();go(PG.add)};
 // glisser le menu vers la gauche pour le fermer
@@ -4660,7 +4612,11 @@ function openRec(r,rr){if(!r)return;
     const hide=()=>{S.recHidden=(S.recHidden||[]).concat(r.id);if(S.autoRec&&S.autoRec[r.id])S.autoRec[r.id].on=false;save();close();rr&&rr();toast("Retiré de la liste")};
     const no2=w.querySelector("#rcNo2");if(no2)no2.onclick=hide;
     w.querySelector("#rcDel").onclick=async()=>{if(!r.man){hide();return}close();if(!await ask(`Supprimer ${r.name} ?`,"Il sera retiré de tes abonnements et du calendrier. Tes opérations restent.","Supprimer",true))return;
-      S.recMan=(S.recMan||[]).filter(m=>m.id!==r.id);if(S.autoRec&&S.autoRec[r.id])S.autoRec[r.id].on=false;save();renderAll();rr&&rr();toast("Abonnement supprimé")};
+      S.recMan=(S.recMan||[]).filter(m=>m.id!==r.id);if(S.autoRec&&S.autoRec[r.id])S.autoRec[r.id].on=false;
+      // sinon Zerly le « retrouve » aussitôt dans tes anciens paiements et il revient dans la liste
+      const mine=new Set(r.ids||[]),back=recurring().filter(x=>!x.man&&x.a===r.a&&x.t===r.t&&(x.ids.some(id=>mine.has(id))||x.key===r.key));
+      if(back.length)S.recHidden=[...new Set((S.recHidden||[]).concat(back.map(x=>x.id)))];
+      save();renderAll();rr&&rr();toast("Abonnement supprimé")};
   }});
 }
 // un abonnement trouvé tout seul devient « à toi » dès que tu le modifies ou que tu relies une opération
@@ -4737,41 +4693,8 @@ TOOL_RENDER.rules=(el,rr)=>{
     const v=await pick(`Règle « ${r.q} »`,[{label:"Modifier",value:"e",icon:icon("pen")},{label:"Supprimer",value:"d",icon:icon("trash")}]);
     if(v==="e")await editRule(r.id);else if(v==="d"){S.rules=S.rules.filter(x=>x!==r);save();toast("Règle supprimée")}rr()});
 };
-/* ---------- Score santé financière ---------- */
-const clamp01=v=>Math.max(0,Math.min(1,v));
+// part des rentrées mise de côté sur un mois
 function rateOf(ym){const m=monthStats(ym);return m.g>0?(m.g-m.d)/m.g:null}
-function scoreData(){
-  const t=todayISO(),last3=[1,2,3].map(i=>addMonths(t.slice(0,7)+"-01",-i).slice(0,7));
-  const st=last3.map(ym=>monthStats(ym)),inc=st.reduce((s,m)=>s+m.g,0),exp=st.reduce((s,m)=>s+m.d,0);
-  const rate=inc>0?(inc-exp)/inc:0,avgExp=exp/3;
-  const sav=S.accounts.filter(a=>a.kind==="Épargne").reduce((s,a)=>s+curBal(a.id),0),cover=avgExp?sav/avgExp:0;
-  const bl=budgetRows(last3[0]),bOk=bl.length?bl.filter(b=>b.p<=1).length/bl.length:null;
-  const since=addDays(t,-365),fees=S.ops.filter(o=>o.d>=since&&o.t==="dep"&&o.c===FEE_CAT).reduce((s,o)=>s+o.m,0)-S.ops.filter(o=>o.d>=since&&o.t==="rem"&&o.c===FEE_REF).reduce((s,o)=>s+o.m,0);
-  // jours dans le rouge sur 90 jours (comptes courants), en remontant le temps
-  const ids=new Set(dailyAccounts().map(a=>a.id));let bal=dailyAccounts().reduce((s,a)=>s+curBal(a.id),0),neg=0;
-  const ops=S.ops.filter(o=>ids.has(o.a)&&o.d>addDays(t,-90)&&inYear(o,curYear())).sort((a,b)=>a.d<b.d?1:-1);let i=0;
-  for(let k=0;k<90;k++){const day=addDays(t,-k);if(bal<-0.004)neg++;while(i<ops.length&&ops[i].d===day){bal-=sv(ops[i]);i++}}
-  const parts=[
-    {k:"rate",n:"Épargne chaque mois",max:30,p:30*clamp01(rate/.2),v:pct(rate*100),tip:rate>=.2?"Bravo : tu mets au moins 20 % de côté.":rate>0?"Vise 10 à 20 % de tes rentrées mis de côté chaque mois.":"Tu dépenses tout ce que tu gagnes : commence par 5 % mis de côté dès la paie."},
-    {k:"cover",n:"Épargne de sécurité",max:25,p:25*clamp01(cover/3),v:cover.toFixed(1).replace(".",",")+" mois",tip:cover>=3?"Tu as plus de 3 mois de dépenses de côté : parfait en cas de coup dur.":"Vise 3 mois de dépenses sur un livret, pour les imprévus."},
-    {k:"budget",n:"Budgets respectés",max:20,p:bOk==null?10:20*bOk,v:bOk==null?"aucun budget":Math.round(bOk*100)+" %",tip:bOk==null?"Crée quelques budgets : c'est le meilleur moyen de garder le contrôle.":bOk>=1?"Tous tes budgets ont été tenus le mois dernier.":"Ajuste les budgets trop serrés, ou surveille les catégories qui débordent."},
-    {k:"fees",n:"Frais bancaires",max:10,p:10*clamp01(1-Math.max(0,fees)/60),v:eurTile(Math.max(0,fees))+" /an",tip:fees<=0?"Aucun frais bancaire sur un an.":"Compare avec une banque moins chère si les frais s'accumulent."},
-    {k:"neg",n:"Jamais dans le rouge",max:15,p:Math.max(0,15-neg),v:neg?plural(neg,"jour")+" à découvert":"0 jour",tip:neg?"Garde une petite marge sur ton compte courant pour éviter les agios.":"Aucun découvert sur les 3 derniers mois."}];
-  const total=Math.round(parts.reduce((s,x)=>s+x.p,0));
-  return {total,parts,rate,cover,lvl:total>=80?"Excellent":total>=60?"Bon":total>=40?"Moyen":"À améliorer"};
-}
-TOOL_RENDER.score=el=>{
-  const s=scoreData(),Y=curYear(),lm=new Date().getMonth()+1;
-  const rates=Array.from({length:lm},(_,i)=>rateOf(Y+"-"+pad2(i+1)));
-  el.innerHTML=`<div class="home-head"><h1 class="large">Score santé</h1></div>
-    <p class="expl">Une note sur 100 pour voir si ton argent est bien géré, et comment faire mieux.</p>
-    <div class="tool-hero c">${ring(s.total/100,s.total,"sur 100")}<div class="th-s"><b>${s.lvl}</b> · calculé sur tes 3 derniers mois</div></div>
-    <div class="group">${s.parts.map(x=>`<div class="cell sc-p"><span class="sp-t"><span class="sp-h"><b>${x.n}</b><span class="num">${Math.round(x.p)} / ${x.max}</span></span>${bar(x.p/x.max)}<small>${esc(x.v)} · ${esc(x.tip)}</small></span></div>`).join("")}</div>
-    <div class="sec">Taux d'épargne <small>${Y}</small></div>
-    <div class="card tool-card"><div class="rbars">${rates.map((r,i)=>`<div class="rb"><span class="rb-c"><i class="${r!=null&&r<0?"neg":""}" style="height:${r==null?0:Math.min(100,Math.abs(r)*200)}%"></i></span><small>${MSHORT[i][0].toUpperCase()}</small></div>`).join("")}</div>
-      <p class="hint" style="margin:8px 0 0;text-align:left">Part de tes rentrées mise de côté. Moyenne : ${pct(median(rates.filter(r=>r!=null))*100)}.</p></div>`;
-};
-
 /* ---------- Patrimoine ---------- */
 const worthAssets=()=>(S.assets||[]).reduce((s,x)=>s+(x.debt?-x.v:x.v),0)-loansLeft();
 function worthNow(){return S.accounts.reduce((s,a)=>s+curBal(a.id),0)+worthAssets()}
@@ -4952,84 +4875,8 @@ function openGoal(id){openPush("Objectif",{id:"t:goal:"+id,render:(el,rr)=>{cons
   el.querySelector("#goDel").onclick=async()=>{if(!await ask("Supprimer cet objectif ?","Il disparaîtra de ta liste. Ton argent, lui, reste sur tes comptes.","Supprimer",true))return;S.goals=S.goals.filter(x=>x!==g);save();renderAll();curPush&&curPush.close();toast("Objectif supprimé")};
 }})}
 
-/* ---------- Défis ---------- */
-// épargne régulière : chaque jour ou chaque semaine, même montant ou montant qui augmente (1 €, 2 €, 3 €…)
-const SAVE_DUR=[["30j","30 jours"],["100j","100 jours"],["365j","1 an (365 jours)"],["12s","12 semaines"],["26s","26 semaines"],["52s","52 semaines"]];
-function saveInfo(c){
-  if(c.type==="s52")Object.assign(c,{type:"save",freq:"w",mode:"prog",step:1,n:52});
-  const wk=c.freq==="w",n=c.n,step=c.step,amt=i=>c.mode==="prog"?step*i:step;
-  const total=c.mode==="prog"?step*n*(n+1)/2:step*n,done=c.done||[],saved=done.reduce((s,i)=>s+amt(i),0);
-  const el=daysBetween(c.start||todayISO(),todayISO()),now=Math.min(n,wk?Math.floor(el/7)+1:el+1);
-  return {wk,n,amt,total,done,saved,now,unit:wk?"semaine":"jour",missed:Array.from({length:now-1},(_,k)=>k+1).filter(i=>!done.includes(i)).length};
-}
-function challengeState(c){
-  const ym=c.ym||todayISO().slice(0,7);
-  if(c.type==="nospend"||c.type==="cap"){const s=spentIn(c.cat,ym),end=endOfMonth(ym+"-01"),over=todayISO()>end,lim=c.type==="cap"?c.amt:0;
-    const ok=s<=lim+.004;return {s,ok,over,lim,txt:c.type==="cap"?`${eurTile(s)} / ${eurTile(lim)}`:s?`${eurTile(s)} dépensés`:"0 € dépensé pour l'instant",p:c.type==="cap"?(lim?s/lim:1):(ok?daysBetween(ym+"-01",todayISO())/Math.max(1,daysBetween(ym+"-01",end)):1)}}
-  const x=saveInfo(c);return {p:x.saved/x.total,txt:`${eurTile(x.saved)} sur ${eurTile(x.total)}`};
-}
-// une phrase de motivation par jour, jamais la même deux jours de suite
-const MOTIV=["Chaque jour tenu, c'est de l'argent qui reste dans ta poche.","Tu fais ça pour toi, et ça se voit.","Le plus dur, c'est de commencer. Toi, c'est déjà fait.","Petit pas après petit pas, tu avances.","Aujourd'hui compte autant qu'hier. Tiens bon !","Tu es plus fort que l'envie du moment.","Imagine ce que tu feras de cet argent économisé.","Un jour de plus, une victoire de plus.","Ton futur toi te dit merci.","La régularité bat la motivation. Continue.","Pas de pression : un jour à la fois.","Tu as déjà prouvé que tu en étais capable.","Ce n'est pas se priver, c'est choisir.","Chaque euro gardé travaille pour tes projets.","Tu tiens le bon bout, ne lâche rien.","Les habitudes se construisent maintenant.","Être fier de soi, ça n'a pas de prix.","Encore un peu, et ce sera une habitude.","Les grandes économies commencent par des petites.","Tu reprends la main sur ton argent.","Rappelle-toi pourquoi tu as commencé.","Un défi tenu, c'est une confiance gagnée.","Tu es à mi-chemin d'une belle réussite.","Ton portefeuille te remercie.","Tu montres l'exemple, même à toi-même.","Le plus beau cadeau, c'est celui que tu te fais en tenant.","Un jour sans craquer, c'est déjà une victoire.","La discipline d'aujourd'hui, c'est la liberté de demain.","Continue comme ça, tu es sur une belle lancée.","Ce que tu ne dépenses pas aujourd'hui t'ouvre des portes demain.","Respire : l'envie passe, la fierté reste.","Tu fais mieux que tu ne le penses.","Ça devient de plus en plus facile, non ?","Encore une journée gagnée sur tes vieilles habitudes.","Tu es en train de changer quelque chose d'important.","Garde le cap, la ligne d'arrivée approche.","Chaque matin est une nouvelle chance de réussir.","Ton objectif est plus proche qu'hier.","Le meilleur moment pour tenir, c'est maintenant.","Bravo d'avoir tenu jusque-là !","Tu n'as rien à prouver, sauf à toi : et tu le fais.","Économiser, c'est s'offrir de la liberté.","Pense à la fin du mois : tu vas être fier.","Une petite victoire aujourd'hui, une grande à la fin.","Tu choisis tes priorités, et c'est puissant."];
-const motivToday=()=>{const d=Math.floor(Date.parse(todayISO())/864e5);return MOTIV[((d%MOTIV.length)+MOTIV.length)%MOTIV.length]};
+// « de mai », « d'avril »
 const deM=m=>(/^[aeiouy]/.test(norm(m))?"d'":"de ")+m;
-const chalName=c=>c.type==="nospend"?`Un mois sans ${c.cat.toLowerCase()}`:c.type==="cap"?`${c.cat} : ${eurTile(c.amt)} maximum`:(c.name||"Mettre de côté");
-const chalActive=c=>{if(c.type==="save"||c.type==="s52"){const x=saveInfo(c);return x.done.length<x.n}return todayISO()<=endOfMonth((c.ym||todayISO().slice(0,7))+"-01")};
-function openChallenge(id){openPush("Défi",{id:"t:chal:"+id,render:(el,rr)=>{const C=S.challenges||[],c=C.find(x=>x.id===id);if(!c){el.innerHTML=empty("Défi supprimé","");return}
-  let h="";
-  if(c.type==="save"||c.type==="s52"){const x=saveInfo(c),cur=x.now,isDone=x.done.includes(cur),left=x.n-x.done.length;
-    h=`<div class="tool-hero c">${ring(x.saved/x.total,Math.round(x.saved/x.total*100)+" %","du défi")}<div class="th-s"><b class="num">${eurTile(x.saved)}</b> mis de côté sur ${eurTile(x.total)}</div></div>
-      <div class="stats"><div class="tile"><div class="v num">${cur}/${x.n}</div><div class="k">${x.unit}</div></div><div class="tile"><div class="v num">${left}</div><div class="k">${x.unit}s restant${left>1?"s":""}</div></div><div class="tile ${x.missed?"warn":""}"><div class="v num">${x.missed}</div><div class="k">en retard</div></div></div>
-      ${x.done.length<x.n?`<button class="primary ${isDone?"alt":""}" id="chDo" style="margin-top:14px">${icon("check")}${isDone?`C'est fait pour ce ${x.unit}`:`J'ai mis ${eurTile(x.amt(cur))} de côté`}</button>`:`<p class="hint">${icon("check")} Défi terminé, bravo !</p>`}
-      <p class="ch-mot">${esc(motivToday())}</p>
-      <div class="fl">Le principe</div><p class="ch-exp">${c.mode==="prog"?`Le montant augmente : ${eurTile(c.step)} le 1er ${x.unit}, ${eurTile(c.step*2)} le 2e, ${eurTile(c.step*3)} le 3e… jusqu'au ${x.n}e. À la fin, tu auras mis ${eurTile(x.total)} de côté.`:`Tu mets ${eurTile(c.step)} de côté chaque ${x.unit}, pendant ${x.n} ${x.unit}s. À la fin, tu auras ${eurTile(x.total)}.`} Coche chaque ${x.unit} quand c'est fait (touche une case pour corriger).</p>
-      <div class="fl">Ton calendrier</div><div class="w52 noswipe">${Array.from({length:x.n},(_,i)=>i+1).map(i=>`<button class="${x.done.includes(i)?"on":""} ${i===cur?"cur":""}" data-w="${i}" aria-label="${capF(x.unit)} ${i}">${i}</button>`).join("")}</div>`}
-  else{const st=challengeState(c),end=endOfMonth(c.ym+"-01"),daysLeft=Math.max(0,daysBetween(todayISO(),end)),dim=+end.slice(8),dayN=Math.min(dim,daysBetween(c.ym+"-01",todayISO())+1);
-    const ops=sortOps(S.ops.filter(o=>o.t==="dep"&&o.c===c.cat&&o.d.startsWith(c.ym)));
-    if(c.type==="nospend")h=`<div class="tool-hero c">${ring(dayN/dim,st.ok?daysLeft+" j":"Raté",st.ok?"à tenir":"ce mois-ci")}<div class="th-s">${st.ok?(st.over?"Réussi ! Bravo 🎉":`Jour ${dayN} sur ${dim} sans ${esc(c.cat.toLowerCase())}`):`${eurTile(st.s)} dépensés en ${esc(c.cat.toLowerCase())} ce mois-ci`}</div></div>
-      <p class="ch-mot">${esc(st.ok?motivToday():"Pas grave : chaque jour est une nouvelle chance. Tu peux relancer un défi le mois prochain.")}</p>
-      <div class="fl">Le principe</div><p class="ch-exp">Pendant tout le mois de ${MONTHS[+c.ym.slice(5)-1]}, aucune dépense dans « ${esc(c.cat)} ». Zerly regarde tes opérations : dès qu'une dépense arrive dans cette catégorie, le défi est raté. Il reste ${plural(daysLeft,"jour")} à tenir.</p>`;
-    else{const left=c.amt-st.s,perDay=daysLeft>0?Math.max(0,left)/(daysLeft+1):Math.max(0,left);
-      h=`<div class="tool-hero c">${ring(Math.min(1,st.p),Math.round(st.p*100)+" %","utilisé")}<div class="th-s"><b class="num">${eurTile(st.s)}</b> sur ${eurTile(c.amt)} en ${esc(c.cat.toLowerCase())}</div></div>
-      <div class="stats"><div class="tile ${left<0?"warn":""}"><div class="v num">${left>=0?eurTile(left):"−"+eurTile(-left)}</div><div class="k">${left>=0?"il te reste":"de dépassement"}</div></div><div class="tile"><div class="v num">${eurTile(perDay)}</div><div class="k">par jour</div></div><div class="tile"><div class="v num">${daysLeft}</div><div class="k">jours restants</div></div></div>
-      <p class="ch-mot">${esc(left>=0?motivToday():"Le plafond est dépassé, mais chaque euro économisé jusqu'à la fin du mois compte encore.")}</p>
-      <div class="fl">Le principe</div><p class="ch-exp">Ne pas dépasser ${eurTile(c.amt)} de dépenses en « ${esc(c.cat)} » en ${MONTHS[+c.ym.slice(5)-1]}. Zerly additionne tes opérations de cette catégorie et te dit combien tu peux encore dépenser par jour.</p>`}
-    if(ops.length)h+=`<div class="fl">Dépenses de ce mois en ${esc(c.cat.toLowerCase())}</div><div class="ops">${ops.slice(0,8).map(o=>opRow(o)).join("")}</div>`}
-  el.innerHTML=`<div class="home-head"><h1 class="large">${esc(chalName(c))}</h1></div>${h}<button class="ghost danger" id="chDel" style="margin-top:18px">${icon("trash")}Supprimer ce défi</button>`;
-  const tog=n=>{c.done=(c.done||[]).includes(n)?c.done.filter(x=>x!==n):(c.done||[]).concat(n);save();renderAll();rr()};
-  el.querySelectorAll("[data-w]").forEach(b=>b.onclick=()=>tog(+b.dataset.w));
-  const d=el.querySelector("#chDo");if(d)d.onclick=()=>{const x=saveInfo(c);const was=x.done.includes(x.now);tog(x.now);if(!was)toast("Bravo, c'est noté 💪")};
-  el.querySelector("#chDel").onclick=async()=>{if(!await ask("Supprimer ce défi ?","Il disparaîtra de ta liste.","Supprimer",true))return;S.challenges=C.filter(x=>x.id!==id);save();renderAll();curPush&&curPush.close();toast("Défi supprimé")};
-}})}
-TOOL_RENDER.challenges=(el,rr)=>{
-  const C=S.challenges||[],ym=todayISO().slice(0,7),mn=MONTHS[+ym.slice(5)-1];
-  const card=c=>{const st=challengeState(c);
-    if(c.type!=="save"&&c.type!=="s52")return `<div class="card goal press ${st.ok===false?"fail":""}" data-chal="${c.id}"><div class="gl-top"><span class="ic">${icon(catIcon(c.cat))}</span><div class="gl-n"><b>${esc(chalName(c))}</b><small>${capF(MONTHS[+c.ym.slice(5)-1])}</small></div>${icon("chev")}</div>
-      ${bar(Math.min(1,st.p),st.ok===false?"over":"")}<div class="gl-f">${st.ok?(st.over?`${icon("check")}Réussi !`:st.txt):`Raté · ${st.txt}`}</div></div>`;
-    const x=saveInfo(c),cur=x.now,isDone=x.done.includes(cur);
-    return `<div class="card goal press" data-chal="${c.id}"><div class="gl-top"><span class="ic">${icon("coins")}</span><div class="gl-n"><b>${esc(chalName(c))}</b><small>${capF(x.unit)} ${cur} sur ${x.n}${x.missed?` · ${x.missed} en retard`:""}</small></div>${icon("chev")}</div>
-      <div class="gl-v"><b class="num">${eurTile(x.saved)}</b><span class="num">/ ${eurTile(x.total)}</span></div>${bar(x.saved/x.total)}
-      ${x.done.length<x.n?`<button class="primary ${isDone?"alt":""} gl-add" data-sv="${c.id}:${cur}">${icon("check")}${isDone?`C'est fait pour ce ${x.unit}`:`J'ai mis ${eurTile(x.amt(cur))} de côté`}</button>`:`<div class="gl-f">${icon("check")}Défi terminé, bravo !</div>`}</div>`};
-  el.innerHTML=`<div class="home-head"><h1 class="large">Défis</h1></div>
-    <p class="expl">Des petits défis pour dépenser moins ou mettre de côté, à ton rythme.</p>
-    ${C.map(card).join("")}
-    <div class="sec">Nouveau défi</div>
-    <div class="group">
-      <button class="cell" data-new="save">${icon("coins")}<span class="ck">Mettre de côté</span>${icon("chev","chev")}</button>
-      <button class="cell" data-new="nospend">${icon("food")}<span class="ck">Un mois sans…</span>${icon("chev","chev")}</button>
-      <button class="cell" data-new="cap">${icon("gauge")}<span class="ck">Dépenser moins de…</span>${icon("chev","chev")}</button>
-    </div>`;
-  el.querySelectorAll("[data-new]").forEach(b=>b.onclick=async()=>{const k=b.dataset.new;let c={id:uid(),type:k,ym};
-    if(k==="save"){const r=await formSheet("Mettre de côté",[{k:"name",label:"Nom",ph:"Ex : Défi vacances",v:""},{k:"d",label:"Durée",type:"choice",v:"52s",opts:SAVE_DUR,icon:"cal"},{k:"mode",label:"Montant",type:"choice",v:"prog",opts:[["prog","Qui augmente (1, 2, 3…)"],["fix","Toujours le même"]],icon:"trend"},{k:"step",label:"Montant de départ",type:"num",v:"1",icon:"cash",req:true,hint:"Exemple : 1 € qui augmente chaque semaine pendant 52 semaines = 1 378 € à la fin. 2 € par jour pendant un an = 730 €."}],"Lancer le défi");
-      if(!r)return;Object.assign(c,{name:r.name||"",freq:r.d.endsWith("s")?"w":"d",n:parseInt(r.d),mode:r.mode,step:r.step,start:todayISO(),done:[]})}
-    else{const cat=await pick("Quelle catégorie ?",catsFor("dep").map(x=>({label:x,value:x,icon:icon(catIcon(x)),sub:avgSpent(x)?"moy. "+eurTile(avgSpent(x)):""})));if(!cat)return;c.cat=cat;
-      if(k==="cap"){const r=await formSheet(cat,[{k:"a",label:"Maximum ce mois-ci",type:"num",ph:String(Math.round(avgSpent(cat)*.8)||50),icon:"cash",req:true}],"Lancer le défi");if(!r)return;c.amt=r.a}}
-    S.challenges=C.concat(c);save();renderAll();rr();toast("Défi lancé, courage !");setTimeout(()=>openChallenge(c.id),350)});
-  el.querySelectorAll(".goal[data-chal]").forEach(c=>c.onclick=e=>{if(e.target.closest("button"))return;openChallenge(c.dataset.chal)});
-  const tog=v=>{const [id,w]=v.split(":");const c=C.find(x=>x.id===id),n=+w;c.done=(c.done||[]).includes(n)?c.done.filter(x=>x!==n):(c.done||[]).concat(n);save();rr()};
-  el.querySelectorAll("[data-w]").forEach(b=>b.onclick=()=>tog(b.dataset.w));
-  el.querySelectorAll("[data-sv]").forEach(b=>b.onclick=()=>{tog(b.dataset.sv);if(!b.classList.contains("alt"))toast("Bravo, c'est noté 💪")});
-};
-
 /* ---------- Simulateurs ---------- */
 // taux officiels des livrets : fichier taux.json du site, mis à jour chaque jour par un robot GitHub
 // (source : service-public.fr) ; sinon les derniers taux connus
@@ -5358,260 +5205,6 @@ function openShGroup(id){
   }});
 }
 
-/* ---------- Garanties ---------- */
-TOOL_RENDER.warranty=(el,rr)=>{
-  const t=todayISO(),D=(S.docs||[]).filter(d=>d.warranty).sort((a,b)=>a.warranty<b.warranty?-1:1);
-  el.innerHTML=`<div class="home-head"><h1 class="large">Garanties</h1></div>
-<p class="expl">Note jusqu'à quand tes achats sont garantis : Zerly te prévient un mois avant la fin.</p>
-    ${D.length?`<div class="group">${D.map(d=>{const n=daysBetween(t,d.warranty);return `<button class="cell" data-wd="${d.id}">${icon("shield")}<span class="ck cm-n">${esc(docTitle(d))}<small>${n<0?"Garantie terminée le ":"Garanti jusqu'au "}${shortDate(d.warranty)}</small></span><span class="cv ${n>=0&&n<=30?"warnc":""}">${n<0?"Finie":n<=30?`${n} j`:Math.round(n/30)+" mois"}${icon("chev")}</span></button>`}).join("")}</div>`
-      :""}
-    <button class="primary" id="wAdd">${icon("plus")}Suivre une garantie</button>`;
-  const setW=async d=>{const r=await formSheet(docTitle(d),[{k:"w",label:"Garanti jusqu'au",type:"date",v:d.warranty||addMonths(todayISO(),24),icon:"shield",hint:"En France, la garantie légale de conformité dure au moins 2 ans pour un produit neuf."}],"Enregistrer");if(!r)return;if(r.w)d.warranty=r.w;else delete d.warranty;save();rr()};
-  el.querySelector("#wAdd").onclick=async()=>{const L=(S.docs||[]).filter(d=>!d.warranty);if(!L.length){toast("Ajoute d'abord une facture (Opérations → Factures)");return}const id=await pick("Quelle facture ?",L.map(d=>({label:docTitle(d),value:d.id,icon:icon("receipt")})));if(id)setW(S.docs.find(d=>d.id===id))};
-  el.querySelectorAll("[data-wd]").forEach(b=>b.onclick=()=>setW(S.docs.find(d=>d.id===b.dataset.wd)));
-};
-
-/* ---------- Récap impôts ---------- */
-// ================= Mes impôts : Zerly accompagne toute la déclaration, étape par étape, du département à l'avis d'impôt =================
-// dates de la déclaration : officielles (lues chaque jour par le robot sur service-public.fr) ou, en attendant, les dates habituelles
-function taxDates(Y){const R=rates().impots;const cur=R&&+R.annee===Y+1?R:null,off=cur&&cur.z1?cur:null,yy=Y+1;
-  const est={ouverture:yy+"-04-10",papier:yy+"-05-20",z1:yy+"-05-22",z2:yy+"-05-29",z3:yy+"-06-05"};
-  const D=Object.assign({},est,off||{},{off:!!off,etat:cur&&cur.etat||""});
-  return Object.assign(D,{avis:yy+"-07-24",remb:yy+"-07-24",correc:yy+"-08-01",taux:yy+"-09-01",solde:yy+"-09-25"})}
-const TAX_ZONE=d=>{const n=parseInt(d,10);return isNaN(n)?(String(d).toUpperCase().startsWith("2")?"z2":"z3"):n<=19?"z1":n<=54?"z2":"z3"};
-const taxYear=()=>{const t=todayISO(),y=+t.slice(0,4);return +t.slice(5,7)>=9?y:y-1};
-const taxDeadline=Y=>{const D=taxDates(Y),dep=(S.profile||{}).dep;return dep?D[TAX_ZONE(dep)]:D.z1};
-const taxSt=Y=>{S.tax=S.tax||{};const x=S.tax[Y]=S.tax[Y]||{sit:{},docs:{},steps:{},checks:{},after:{}};
-  const old=(S.taxCheck||{})[Y];if(old&&!x.mig){const map={login:"login",situation:"famille",salaires:"prerempli",dons:"charges",garde:"charges",frais:"frais",placements:"ajout",signer:"signer"};for(const k in old)if(old[k]&&map[k])x.steps[map[k]]=true;x.mig=1}
-  for(const k of ["sit","docs","steps","checks","after"])x[k]=x[k]||{};
-  if(x.sit.fam&&!x.sit.fmar&&!x.sit.fdiv){x.sit.fmar=1;delete x.sit.fam}
-  return x};
-// ---------- toutes les situations possibles
-const TAX_FST=[["cel","Célibataire"],["mar","Marié(e)"],["pac","Pacsé(e)"],["div","Divorcé(e) ou séparé(e)"],["veu","Veuf ou veuve"]];
-const TAX_SIT=[["Ton foyer",[["enf","Enfants mineurs à charge"],["gal","Enfant en garde alternée"],["maj","Enfant majeur rattaché (étudiant…)"],["iso","Je vis seul(e) avec mes enfants"],["rat","Je suis rattaché(e) au foyer de mes parents"],["asc","J'aide un parent âgé (argent, hébergement)"],["inv","Invalidité ou carte mobilité inclusion"],["anc","Ancien combattant de plus de 74 ans"]]],
-  ["Tes revenus en {Y}",[["sal","Salarié(e)"],["alt","Apprenti(e) ou alternant(e)"],["etu","Job étudiant (moins de 26 ans)"],["sta","Stage gratifié"],["hsup","Heures supplémentaires"],["ij","Arrêt maladie ou congé maternité"],["cho","Allocations chômage"],["ret","Retraite ou pension"],["ind","Indépendant(e), micro-entreprise"],["crea","J'ai créé mon entreprise"],["penr","Pension alimentaire reçue"],["etr","Revenus de l'étranger"]]],
-  ["Ton épargne et tes biens",[["loy","Location vide (loyers)"],["meu","Location meublée ou Airbnb"],["fin","Actions, dividendes, intérêts imposables"],["av","Retrait d'assurance-vie"],["per","Versements sur un PER"],["cry","J'ai vendu des cryptos"],["cpt","Compte à l'étranger (Revolut, N26, PayPal…)"],["rs","Résidence secondaire"],["defi","Investissement immobilier défiscalisé (Pinel…)"]]],
-  ["Ce qui fait baisser ton impôt",[["don","Dons à des associations"],["gar","Enfant de moins de 6 ans gardé"],["dom","Emploi à domicile (ménage, cours…)"],["pen","Pension alimentaire versée"],["frr","Longs trajets pour aller travailler"],["scol","Enfants au collège, au lycée ou en études"],["synd","Cotisations syndicales"],["ehpad","Proche en maison de retraite"],["borne","Borne de recharge électrique installée"]]],
-  ["Ce qui a changé en {Y}",[["first","C'est ma première déclaration"],["dem","J'ai déménagé"],["fmar","Mariage ou PACS"],["fdiv","Divorce ou séparation"],["nais","Naissance ou adoption"],["dec","Décès du conjoint"],["depart","Départ ou retour de l'étranger"]]]];
-function taxGuess(Y){const ops=S.ops.filter(o=>inYear(o,Y)),has=f=>ops.some(f),g={};
-  if(has(o=>o.t==="rem"&&o.c==="Salaire"))g.sal=1;
-  if(has(o=>o.t==="rem"&&(o.c==="Allocations & chômage"||/chomage|france travail|pole emploi/.test(norm(o.l)))))g.cho=1;
-  if(has(o=>o.t==="rem"&&o.c==="Retraite & pension"))g.ret=1;
-  if(has(o=>o.t==="rem"&&o.c==="Loyers perçus"))g.loy=1;
-  if(has(o=>o.t==="rem"&&/airbnb|booking|abritel/.test(norm(o.l))))g.meu=1;
-  if(has(o=>o.t==="rem"&&/cpam|indemnites journalieres|ameli/.test(norm(o.l))))g.ij=1;
-  if(has(o=>o.t==="dep"&&o.c==="Dons aux associations"))g.don=1;
-  if(has(o=>o.t==="dep"&&o.c==="Enfants & garde"))g.gar=1;
-  if(has(o=>o.t==="dep"&&/urssaf/.test(norm(o.l))))g.ind=1;
-  if(has(o=>o.t==="dep"&&/cesu|pajemploi/.test(norm(o.l))))g.dom=1;
-  if(has(o=>o.t==="dep"&&/syndicat|cfdt|cgt|unsa|force ouvriere|cfe-?cgc/.test(norm(o.l))))g.synd=1;
-  if(has(o=>o.t==="rem"&&o.c==="Intérêts")||S.accounts.some(a=>a.invest))g.fin=1;
-  if(S.accounts.some(a=>/revolut|n26|paypal|wise|bunq|trade ?republic|lydia|sumeria|vivid|nickel/.test(norm(a.name))))g.cpt=1;
-  return g}
-// ---------- documents (type de fichier rangé dans Zerly)
-const TAX_DOCS=[["Identité et compte",[["id","Pièce d'identité","Carte d'identité ou passeport."],
-    ["nf","Numéro fiscal et mot de passe impots.gouv.fr","Sur ton dernier avis d'impôt, en haut."],
-    ["avis","Ton dernier avis d'impôt","Dans ton espace impots.gouv.fr.",s=>!s.first,"impot"],
-    ["rib","RIB du compte pour les remboursements","Dans l'appli de ta banque."],
-    ["adr","Ancienne et nouvelle adresse, date du déménagement","Avec la date du déménagement.",s=>s.dem||s.depart],
-    ["famd","Acte de mariage, de PACS, jugement, acte de naissance ou de décès","Avec la date exacte.",s=>s.fmar||s.fdiv||s.nais||s.dec,"attest"],
-    ["ratt","Demande de rattachement signée par ton enfant majeur","Signée par ton enfant.",s=>s.maj,"attest"],
-    ["galt","Jugement ou accord de garde alternée","Pour partager la part de l'enfant.",s=>s.gal,"attest"],
-    ["invd","Carte mobilité inclusion (mention invalidité)","Peut te donner une demi-part en plus.",s=>s.inv,"attest"],
-    ["ancd","Carte du combattant","Demi-part en plus après 74 ans.",s=>s.anc,"attest"]]],
-  ["Tes revenus",[["bul","Fiche de paie de décembre","Le « net imposable » y est écrit.",s=>s.sal||s.alt||s.hsup,"paie"],
-    ["att","Attestation fiscale de l'employeur","Si ton employeur t'en envoie une.",s=>s.sal,"attest"],
-    ["altd","Contrat d'apprentissage et total de tes salaires","Non imposé jusqu'au SMIC annuel.",s=>s.alt,"attest"],
-    ["etud","Fiches de paie de ton job étudiant","Non imposé jusqu'à 3 SMIC mensuels.",s=>s.etu,"paie"],
-    ["stad","Attestation de gratification de stage","Non imposé jusqu'au SMIC annuel.",s=>s.sta,"attest"],
-    ["ijd","Attestation de la CPAM (indemnités journalières)","Sur ton compte ameli.",s=>s.ij,"attest"],
-    ["ft","Attestation fiscale France Travail","Sur francetravail.fr, « Mes paiements ».",s=>s.cho,"attest"],
-    ["retd","Attestation fiscale de ta caisse de retraite","Sur ton espace retraite.",s=>s.ret,"attest"],
-    ["ca","Chiffre d'affaires de l'année","Le total de tes déclarations Urssaf.",s=>s.ind||s.crea||s.meu,"urssaf"],
-    ["cread","Date de début d'activité","Sur ton avis de situation INSEE.",s=>s.crea,"urssaf"],
-    ["penrd","Montant des pensions alimentaires reçues","Elles sont imposables.",s=>s.penr],
-    ["etrd","Montants de tes revenus étrangers","Et l'impôt déjà payé là-bas.",s=>s.etr||s.depart,"attest"]]],
-  ["Ton épargne et tes biens",[["loyd","Loyers encaissés et charges de l'année","Le total de l'année.",s=>s.loy],
-    ["meud","Relevés Airbnb, Booking ou de tes recettes de location meublée","Le total de tes recettes.",s=>s.meu,"attest"],
-    ["ifu","IFU de ta banque ou de ton courtier","Envoyé par ta banque en mars ou avril.",s=>s.fin,"impot"],
-    ["avd","Attestation de rachat de ton assureur","Envoyée par ton assureur.",s=>s.av,"attest"],
-    ["perd","Attestation de versements sur ton PER","Déductible de tes revenus.",s=>s.per,"attest"],
-    ["cryd","Historique de tes ventes de cryptos","Prix d'achat et de vente.",s=>s.cry],
-    ["cptd","Références de ton compte à l'étranger","Banque, pays, numéro, date d'ouverture.",s=>s.cpt],
-    ["rsd","Infos sur ta résidence secondaire","Adresse, louée ou non.",s=>s.rs],
-    ["defid","Attestation de ton investissement (Pinel, Denormandie…)","Fournie par le promoteur ou le notaire.",s=>s.defi,"attest"],
-    ["bien","Tes logements à jour sur impots.gouv.fr","Rubrique « Biens immobiliers ».",s=>s.loy||s.meu||s.rs||s.dem]]],
-  ["Ce qui fait baisser ton impôt",[["donsd","Reçus fiscaux des associations","Reçus en début d'année.",s=>s.don,"attest"],
-    ["garded","Attestation de la crèche ou de la nounou","Montant payé, sans les aides CAF.",s=>s.gar,"attest"],
-    ["domd","Attestation fiscale Urssaf, CESU ou de l'organisme","Reçue en début d'année.",s=>s.dom,"urssaf"],
-    ["pend","Preuves de versement de la pension","Virements et jugement.",s=>s.pen||s.asc],
-    ["frrd","Tes frais réels","Kilomètres, repas, justificatifs.",s=>s.frr],
-    ["scold","Certificat de scolarité de chaque enfant","Un par enfant.",s=>s.scol,"attest"],
-    ["syndd","Attestation de cotisation syndicale","Envoyée par ton syndicat.",s=>s.synd,"attest"],
-    ["ehpadd","Facture annuelle de la maison de retraite","Pour une réduction d'impôt.",s=>s.ehpad,"attest"],
-    ["borned","Facture de la borne de recharge","Peut donner un crédit d'impôt.",s=>s.borne,"facture"]]]];
-const TAX_FORMS=[["2042","Déclaration des revenus",()=>1,"La déclaration principale : tout le monde la remplit."],
-  ["2042-RICI","Réductions et crédits d'impôt",s=>s.don||s.gar||s.dom||s.scol||s.synd||s.ehpad||s.borne||s.defi,"Dons, garde d'enfants, emploi à domicile, scolarité, syndicat, maison de retraite, borne de recharge, investissement locatif."],
-  ["2042-C","Revenus complémentaires",s=>s.fin||s.etr||s.cry||s.av||s.per,"Certains revenus de placements, de l'étranger, et les versements sur un PER."],
-  ["2042-C-PRO","Revenus des indépendants et location meublée",s=>s.ind||s.crea||s.meu,"Chiffre d'affaires d'une micro-entreprise ou recettes d'une location meublée (Airbnb…)."],
-  ["2044","Revenus fonciers au réel",s=>s.loy,"Seulement si tes loyers dépassent 15 000 € par an ou si tu choisis le réel ; sinon, une seule case suffit (micro-foncier)."],
-  ["2047","Revenus de l'étranger",s=>s.etr||s.depart,"Pour les revenus perçus hors de France."],
-  ["2074","Plus-values de titres",s=>s.fin,"Seulement dans certains cas de vente d'actions (souvent déjà prérempli par ta banque)."],
-  ["2086","Cessions de cryptos",s=>s.cry,"Si tu as vendu des cryptos contre des euros."],
-  ["3916","Comptes à l'étranger",s=>s.cpt,"Obligatoire pour chaque compte ouvert hors de France (Revolut, N26, PayPal…), même vide : l'oubli coûte une amende."]];
-// conseils selon la situation : ce qu'on oublie souvent
-const TAX_TIPS=[[s=>s.iso,"Parent seul : coche la case T. Elle te donne une demi-part en plus."],[s=>s.gal,"Garde alternée : chaque parent compte l'enfant pour moitié (un quart de part chacun)."],
-  [s=>s.maj,"Enfant majeur : soit tu le rattaches (une demi-part), soit tu lui verses une pension que tu déduis. Choisis ce qui te fait payer le moins."],
-  [s=>s.rat,"Rattaché(e) à tes parents : tu ne fais pas ta propre déclaration, tes revenus vont sur la leur."],
-  [s=>s.etu,"Job étudiant (moins de 26 ans) : tes salaires ne sont pas imposés jusqu'à 3 SMIC mensuels."],[s=>s.alt,"Apprenti(e) : tes salaires ne sont pas imposés jusqu'au montant du SMIC annuel."],
-  [s=>s.sta,"Stage : la gratification n'est pas imposée jusqu'au montant du SMIC annuel."],[s=>s.hsup,"Heures supplémentaires : elles ne sont pas imposées jusqu'à 7 500 € par an (souvent déjà remplies)."],
-  [s=>s.per,"PER : ce que tu as versé se déduit de tes revenus (dans la limite d'un plafond indiqué sur ton avis d'impôt)."],[s=>s.asc,"Parent âgé : l'argent que tu lui verses pour vivre peut se déduire comme une pension alimentaire."],
-  [s=>s.dec,"Décès du conjoint : tu fais deux déclarations pour l'année, une jusqu'au décès et une après."],[s=>s.fmar||s.fdiv,"Mariage, PACS ou séparation : une seule déclaration commune pour l'année, ou deux séparées, au choix."],
-  [s=>s.first,"Première déclaration : tu n'as pas encore de numéro fiscal ? Ton service des impôts te le donne, ou utilise FranceConnect."],
-  [s=>s.meu,"Location meublée ou Airbnb : jusqu'à un certain montant, l'abattement automatique (micro-BIC) suffit."],
-  [()=>1,"Vendre tes propres affaires (Vinted, Leboncoin) n'est pas imposable, sauf si c'est une vraie activité de revente."]];
-const TAX_STEPS=[["login","Connecte-toi sur impots.gouv.fr","Avec ton numéro fiscal ou FranceConnect."],
-  ["identite","Vérifie ton identité et ton adresse","Change l'adresse si tu as déménagé.",s=>s.dem?"Tu as déménagé : indique ta nouvelle adresse et la date.":""],
-  ["famille","Vérifie ta situation de famille","Mariage, PACS, enfants…",s=>s.fmar||s.fdiv||s.nais||s.dec?"Un changement cette année : indique-le avec sa date.":s.iso?"Parent seul : coche la case T.":s.enf||s.maj?"Vérifie le nombre d'enfants à charge.":""],
-  ["prerempli","Contrôle les revenus déjà remplis","Compare avec tes documents."],
-  ["ajout","Ajoute ce qui manque","Loyers, intérêts, revenus d'indépendant…"],
-  ["annexes","Coche les annexes dont tu as besoin","Coche les rubriques, les formulaires s'ajoutent."],
-  ["charges","Ajoute tes réductions et crédits d'impôt","Dons, garde d'enfants, emploi à domicile…"],
-  ["frais","Choisis : 10 % automatiques ou frais réels","Les 10 % suffisent dans la plupart des cas."],
-  ["recap","Lis le récapitulatif","Ton impôt estimé doit te paraître logique."],
-  ["banque","Vérifie tes coordonnées bancaires","Pour les remboursements et prélèvements."]];
-const TAX_CHECKS=[["Identité et adresse correctes"],["Situation de famille et enfants à charge correctes"],["Salaires préremplis vérifiés"],["Revenus complémentaires déclarés"],["Comptes à l'étranger déclarés (3916)",s=>s.cpt],["Frais et déductions vérifiés"],["Réductions et crédits d'impôt vérifiés"],["Coordonnées bancaires correctes"],["Déclaration relue en entier"]];
-const TAX_SIGN=[["signer","Signe ta déclaration","Bouton « Signer ma déclaration »."],["accuse","Garde l'accusé de réception","C'est ta preuve. Garde-le ici.","impot"]];
-const TAX_AFTER=[["avis","Récupère ton avis d'impôt","Dans ton espace impots.gouv.fr.","avis","impot"],
-  ["remb","Remboursement ou reste à payer","Remboursement fin juillet, sinon prélèvement en septembre.","remb"],
-  ["correc","Une erreur ? Corrige en ligne","Possible jusqu'à début décembre.",""],
-  ["taux","Ton nouveau taux de prélèvement","Il change en septembre, sur ta fiche de paie.","taux"],
-  ["garder","Garde tes justificatifs 3 ans","Ils sont rangés dans Zerly.",""]];
-const TXO={};
-// les étapes, dans l'ordre : chacune s'ouvre quand la précédente est terminée
-function taxStages(Y){const st=taxSt(Y),sit=st.sit,dep=(S.profile||{}).dep;
-  const docs=TAX_DOCS.flatMap(g=>g[1]).filter(d=>!d[3]||d[3](sit)),checks=TAX_CHECKS.filter(c=>!c[1]||c[1](sit));
-  const L=[["dep","Ton département",!!(dep&&st.depOk),1,dep&&st.depOk?1:0],["sit","Ta situation",!!st.sitDone,1,st.sitDone?1:0],
-    ["docs","Tes documents à rassembler",docs.every(d=>st.docs[d[0]])||!!st.docsSkip,docs.length,docs.filter(d=>st.docs[d[0]]).length],
-    ["forms","Tes formulaires",!!st.formsOk,1,st.formsOk?1:0],
-    ["steps","Déclarer sur impots.gouv.fr",TAX_STEPS.every(x=>st.steps[x[0]]),TAX_STEPS.length,TAX_STEPS.filter(x=>st.steps[x[0]]).length],
-    ["checks","Les vérifs avant de signer",checks.every(c=>st.checks[c[0]]),checks.length,checks.filter(c=>st.checks[c[0]]).length],
-    ["sign","Signer et garder la preuve",TAX_SIGN.every(x=>st.steps[x[0]]),TAX_SIGN.length,TAX_SIGN.filter(x=>st.steps[x[0]]).length],
-    ["after","Après la déclaration",TAX_AFTER.every(x=>st.after[x[0]]),TAX_AFTER.length,TAX_AFTER.filter(x=>st.after[x[0]]).length]];
-  let open=true;return L.map(([k,n,done,max,cnt])=>{const r={k,n,done,max,cnt,unlocked:open};if(!done)open=false;return r})}
-function taxNext(Y){const st=taxSt(Y),D=taxDates(Y),t=todayISO(),dl=taxDeadline(Y),cur=taxStages(Y).find(x=>!x.done);
-  if(!cur)return {k:"done",t:"Tout est fait pour cette année 🎉",s:"Zerly te prévient quand la prochaine déclaration approche."};
-  const left=daysBetween(t,dl);
-  const M={dep:["Commence par ton département","Il donne ta date limite pour déclarer en ligne."],sit:["Dis à Zerly ta situation","1 minute : Zerly te prépare la liste exacte de ce qu'il te faut."],
-    docs:[`Rassemble tes documents : encore ${cur.max-cur.cnt}`,t<D.ouverture?`Pas de stress : la déclaration ouvre le ${longDate(D.ouverture)}.`:`Avant le ${longDate(dl)}.`],
-    forms:["Regarde tes formulaires","Et ce qu'il faut savoir pour ta situation."],
-    steps:[t<D.ouverture?"Tout est prêt 👌":cur.cnt?"Continue ta déclaration":"Tu peux déclarer maintenant",t<D.ouverture?`Rendez-vous le ${longDate(D.ouverture)} pour déclarer. Zerly te préviendra.`:left<0?"La date limite est passée : déclare au plus vite, la majoration augmente avec le temps.":`Plus que ${plural(left,"jour")} (jusqu'au ${longDate(dl)}).`],
-    checks:["Les dernières vérifs","Avant de signer, relis ces points."],sign:["Signe ta déclaration","Puis garde l'accusé de réception."],
-    after:[(TAX_AFTER.find(x=>!st.after[x[0]])||[])[1]||"Après la déclaration",(TAX_AFTER.find(x=>!st.after[x[0]])||[])[2]||""]};
-  return {k:cur.k,t:M[cur.k][0],s:M[cur.k][1]}}
-const taxFiles=(Y,key)=>(S.docs||[]).filter(d=>d.taxY===Y&&(!key||d.taxKey===key));
-async function taxAttach(Y,key,kind,label){const files=await chooseFiles();if(!files.length)return false;
-  await addDocs(files,null,kind||"attest",{taxY:Y,taxKey:key,title:label+" · "+Y});return true}
-TOOL_RENDER.taxes=el=>{
-  const Y=+(el.dataset.ty||taxYear()),st=taxSt(Y),sit=st.sit,D=taxDates(Y),t=todayISO(),dep=(S.profile||{}).dep||"",dl=taxDeadline(Y);
-  if(!st.sitDone&&!st.guessed){Object.assign(sit,taxGuess(Y));st.guessed=1}
-  const guess=taxGuess(Y),stages=taxStages(Y),nx=taxNext(Y),cur=stages.find(x=>!x.done);
-  const ops=(tt,f)=>S.ops.filter(o=>o.t===tt&&inYear(o,Y)&&f(o)),sum=L=>L.reduce((s,o)=>s+o.m,0);
-  const donL=ops("dep",o=>o.c==="Dons aux associations"),help=donL.filter(o=>/restos?|secours|croix|emmaus|abbe pierre|banque alimentaire|fondation de france|samu social/.test(norm(o.l))),gen=donL.filter(o=>!help.includes(o));
-  const garde=sum(ops("dep",o=>o.c==="Enfants & garde")),trans=sum(ops("dep",o=>o.c==="Carburant"||o.c==="Transport"));
-  const sal=sum(ops("rem",o=>o.c==="Salaire")),cho=sum(ops("rem",o=>o.c==="Allocations & chômage")),retr=sum(ops("rem",o=>o.c==="Retraite & pension")),int=sum(ops("rem",o=>o.c==="Intérêts")),loy=sum(ops("rem",o=>o.c==="Loyers perçus"));
-  const docs=TAX_DOCS.map(([g,L])=>[g,L.filter(d=>!d[3]||d[3](sit))]).filter(g=>g[1].length);
-  const forms=TAX_FORMS.filter(f=>f[2](sit)),checks=TAX_CHECKS.filter(c=>!c[1]||c[1](sit)),tips=TAX_TIPS.filter(x=>x[0](sit)).map(x=>x[1]);
-  const pct=stages.reduce((a,s)=>a+(s.done?1:s.cnt/Math.max(1,s.max)),0)/stages.length;
-  const hints={prerempli:[sal&&`Salaires reçus d'après Zerly : ${eurTile(sal)} (le montant net ; la déclaration utilise le « net imposable »).`,cho&&`Chômage reçu : ${eurTile(cho)}.`,retr&&`Retraite reçue : ${eurTile(retr)}.`].filter(Boolean).join(" "),
-    ajout:[loy&&`Loyers perçus : ${eurTile(loy)} (case 4BE en micro-foncier).`,int&&`Intérêts : ${eurTile(int)} (les livrets A, LDDS et LEP ne se déclarent pas).`].filter(Boolean).join(" "),
-    annexes:forms.length>1?`Pour toi : ${forms.slice(1).map(f=>f[0]).join(", ")}.`:"",
-    charges:[sum(gen)&&`Dons : ${eurTile(sum(gen))} (case 7UF, 66 % de réduction).`,sum(help)&&`Dons d'aide aux personnes : ${eurTile(sum(help))} (case 7UD, 75 %).`,garde&&`Garde d'enfants : ${eurTile(garde)} (cases 7GA à 7GG, 50 %).`].filter(Boolean).join(" "),
-    frais:trans?`Zerly a vu ${eurTile(trans)} de transport et carburant : compare avec 10 % de tes salaires${sal?` (≈ ${eurTile(sal*.1)})`:""}.`:""};
-  const fileChips=key=>{const F=taxFiles(Y,key);return F.length?`<div class="tx-files">${F.map(d=>`<span class="tx-file" data-doc="${d.id}">${icon(isPdf(d)?"file":"photo")}${esc(docTitle(d).replace(/ · \d{4}$/,""))}</span>`).join("")}</div>`:""};
-  const tick=(attr,key,on,title,sub,o={})=>`<div class="cell tx-row ${o.lock?"locked":""}"><button class="tx-hit" data-${attr}="${esc(key)}" ${o.lock?"disabled":""}><span class="tx-n ${on?"on":""}">${on?icon("check"):o.num||""}</span><span class="ck cm-n">${title}${sub?`<small>${sub}</small>`:""}${o.extra?`<em class="tx-z">${esc(o.extra)}</em>`:""}</span></button>${o.kind?`<button class="tx-clip" data-txf="${esc(key)}" data-kind="${o.kind}" data-label="${esc(title)}" aria-label="Garder le fichier dans Zerly">${icon("clip")}</button>`:""}${o.kind?fileChips(key):""}</div>`;
-  const dRow=(lab,d,me)=>`<div class="cell ${me?"tx-me":""}">${icon("cal")}<span class="ck cm-n">${lab}</span><span class="cv">${capF(longDate(d).replace(/^\w+ /,""))}</span></div>`;
-  const body={
-    dep:`<p class="expl" style="margin-top:0">Il donne ta date limite pour déclarer en ligne.</p>
-      <div class="group"><button class="cell" id="txDep">${icon("home")}<span class="ck">Ton département</span><span class="cv">${dep?esc(dep):"Choisir"}${icon("chev")}</span></button></div>
-      ${dep?`<div class="group" style="margin-top:12px">${dRow("Ouverture de la déclaration en ligne",D.ouverture)}${dRow("Ta date limite en ligne",dl,1)}${dRow("Déclaration papier",D.papier)}${dRow("Avis d'impôt disponible (environ)",D.avis)}${dRow("Nouveau taux de prélèvement",D.taux)}</div>
-      <p class="hint" style="text-align:left;margin-top:8px">${D.off?"Dates officielles.":"Dates habituelles, mises à jour dès que l'État publie les officielles."} Zerly te prévient avant chaque date.</p>`:""}
-      ${st.depOk?"":`<button class="primary" id="txDepOk" style="margin-top:14px" ${dep?"":"disabled"}>${icon("check")}Valider et continuer</button>`}`,
-    sit:`<p class="expl" style="margin-top:0">Touche ce qui te concerne en ${Y}.${Object.keys(guess).length?" ✦ = deviné d'après tes opérations.":""}</p>
-      <div class="fl">Ta situation de famille</div><div class="tx-chips">${TAX_FST.map(([k,l])=>`<button class="chip ${sit.fst===k?"on":""}" data-fst="${k}">${l}</button>`).join("")}</div>
-      ${TAX_SIT.map(([g,L])=>`<div class="fl">${g.replace("{Y}",Y)}</div><div class="tx-chips">${L.map(([k,l])=>`<button class="chip ${sit[k]?"on":""}" data-sit="${k}">${guess[k]?"✦ ":""}${l}</button>`).join("")}</div>`).join("")}
-      <button class="primary" id="txSitOk" style="margin-top:16px" ${sit.fst?"":"disabled"}>${icon("check")}${st.sitDone?"C'est à jour":"Valider"}</button>
-      ${sit.fst?"":`<p class="hint">Choisis d'abord ta situation de famille.</p>`}`,
-    docs:docs.map(([g,L])=>`<div class="fl">${g}</div><div class="group tx-steps">${L.map(d=>tick("txd",d[0],st.docs[d[0]],d[1],d[2],{kind:d[4]})).join("")}</div>`).join("")
-      +`<p class="hint" style="text-align:left;margin-top:8px">Coche quand tu l'as. Le trombone 📎 garde le fichier dans Zerly (facultatif).</p>
-      ${!st.docsSkip&&!stages[2].done?`<button class="tx-skip" id="txDocSkip">Je n'ai pas tout : continuer quand même</button>`:""}`,
-    forms:`<p class="expl" style="margin-top:0">En ligne, rien à télécharger : coche simplement ces rubriques dans ta déclaration.</p>
-      <div class="group">${forms.map(f=>`<a class="cell" href="${f[0]==="2042"?"https://www.impots.gouv.fr/formulaire/2042/declaration-des-revenus":"https://www.impots.gouv.fr/recherche?keys="+encodeURIComponent(f[0])}" target="_blank" rel="noopener"><span class="tx-f">${f[0]}</span><span class="ck cm-n tx-wrap">${f[1]}<small>${f[3]}</small></span>${icon("chev","chev")}</a>`).join("")}</div>
-      ${tips.length?`<div class="fl">Bon à savoir</div><div class="tx-tips">${tips.slice(0,4).map(x=>`<p>${icon("spark")}<span>${esc(x)}</span></p>`).join("")}</div>`:""}
-      ${st.formsOk?"":`<button class="primary" id="txFormsOk" style="margin-top:14px">${icon("check")}C'est noté</button>`}`,
-    steps:`${t<D.ouverture?`<p class="expl" style="margin-top:0">Ouverture le ${longDate(D.ouverture)}. Le jour J, coche chaque étape au fur et à mesure.</p>`:""}
-      <div class="group tx-steps">${TAX_STEPS.map(([k,n,d,f],i)=>{const on=st.steps[k],prevOk=i===0||st.steps[TAX_STEPS[i-1][0]],nextOn=i<TAX_STEPS.length-1&&st.steps[TAX_STEPS[i+1][0]];
-        return tick("txs2",k,on,n,d,{num:i+1,lock:(!on&&!prevOk)||(on&&nextOn),extra:[f&&f(sit),hints[k]].filter(Boolean).join(" ")})}).join("")}</div>
-      <a class="ghost tx-link" href="https://www.impots.gouv.fr/accueil" target="_blank" rel="noopener">${icon("link")}Ouvrir impots.gouv.fr</a>`,
-    checks:`<div class="group tx-steps">${checks.map(c=>tick("txc",c[0],st.checks[c[0]],c[0])).join("")}</div>`,
-    sign:`<div class="group tx-steps">${TAX_SIGN.map(([k,n,d,kind],i)=>tick("txs2",k,st.steps[k],n,d,{num:i+1,lock:i===1&&!st.steps.signer&&!st.steps.accuse,kind})).join("")}</div>`,
-    after:`<div class="group tx-steps">${TAX_AFTER.map(a=>tick("txa",a[0],st.after[a[0]],a[1],a[2],{kind:a[4],extra:a[3]&&D[a[3]]?`Vers le ${dayMonth(D[a[3]])}`:""})).join("")}</div>`};
-  const ic={dep:"pin",sit:"user",docs:"file",forms:"list",steps:"link",checks:"shield",sign:"pen",after:"check"};
-  const SUM={dep:()=>dep?`Département ${esc(dep)} · avant le ${dayMonth(dl)}`:"",sit:()=>{const n=Object.keys(sit).filter(k=>sit[k]&&k!=="fst").length;return (TAX_FST.find(x=>x[0]===sit.fst)||["",""])[1]+(n?` · ${n} choix`:"")},
-    docs:()=>`${stages[2].cnt} sur ${stages[2].max}`,forms:()=>forms.map(f=>f[0]).join(", "),steps:()=>"Fait",checks:()=>"Fait",sign:()=>"Envoyée",after:()=>"Fait"};
-  const sec=s=>{const op=s.unlocked&&(TXO[s.k]!=null?TXO[s.k]:cur&&cur.k===s.k);
-    if(!s.unlocked)return "";
-    if(s.done&&!op)return `<button class="txd-row" data-txo="${s.k}">${icon("check")}<span><b>${s.n}</b><small>${SUM[s.k]()}</small></span><em>Voir</em></button>`;
-    return `<div class="txs ${op?"open":""} ${s.unlocked?"":"locked"} ${s.done?"done":""}" data-txs="${s.k}"><button class="txs-h" data-txo="${s.k}" ${s.unlocked?"":"disabled"}>${icon(s.unlocked?ic[s.k]:"lock")}<span class="txs-t">${s.n}${s.unlocked?"":"<small>Termine l'étape d'avant pour l'ouvrir</small>"}</span>${s.unlocked&&s.max>1?`<span class="txs-n ${s.done?"ok":""}">${s.done?icon("check"):""}${s.cnt}/${s.max}</span>`:s.done?`<span class="txs-n ok">${icon("check")}</span>`:""}${s.unlocked?icon("chev","txs-c"):""}</button>${op?`<div class="txs-b">${body[s.k]}</div>`:""}</div>`};
-  const ring=`<svg class="tx-ring" viewBox="0 0 44 44"><circle cx="22" cy="22" r="19"/><circle cx="22" cy="22" r="19" style="stroke-dasharray:${(119.4*pct).toFixed(1)} 119.4"/></svg>`;
-  el.innerHTML=`<div class="home-head"><h1 class="large">Mes impôts</h1></div>
-    <div class="hscroll tx-years">${[taxYear(),taxYear()-1].map(y=>`<button class="chip ${y===Y?"on":""}" data-ty="${y}">Déclaration ${y+1}<small> · revenus ${y}</small></button>`).join("")}</div>
-    <div class="tool-hero tx-hero"><div class="tx-hk"><span>Ta prochaine étape</span><span class="tx-pc">${ring}<b>${Math.round(pct*100)} %</b></span></div><div class="tx-ht">${esc(nx.t)}</div><div class="th-s">${esc(nx.s)}</div>
-      ${cur?`<button class="tx-go" data-txgo="${cur.k}">C'est parti${icon("chev")}</button>`:""}</div>
-    ${stages.map(sec).join("")}
-    ${(()=>{const rest=stages.filter(x=>!x.unlocked);return rest.length?`<p class="tx-next">${icon("lock")}Ensuite : ${rest.map(x=>x.n.toLowerCase()).join(", ")}.</p>`:""})()}
-    <div class="tx-help"><b>Besoin d'aide ?</b>
-      <a href="tel:0809401401">${icon("phone")}0 809 401 401</a><a href="https://www.impots.gouv.fr/accueil" target="_blank" rel="noopener">${icon("mail")}Messagerie</a><a href="https://www.france-services.gouv.fr" target="_blank" rel="noopener">${icon("users")}France Services</a>
-      <small>Du lundi au vendredi, 8 h 30 à 19 h. France Services t'aide gratuitement, près de chez toi.</small></div>
-    <p class="hint">Zerly t'aide à t'organiser. En cas de doute, c'est impots.gouv.fr qui fait foi. Ce n'est pas un conseil fiscal.</p>`;
-  const rr=()=>TOOL_RENDER.taxes(el);
-  const flip=(o,k)=>{o[k]=!o[k];saveLocal();notifSoon();rr()};
-  const goStage=k=>{for(const x in TXO)TXO[x]=false;TXO[k]=true;rr();setTimeout(()=>{const s=el.querySelector(`[data-txs="${k}"]`);s&&s.scrollIntoView({behavior:"smooth",block:"start"})},60)};
-  const afterDone=prevK=>{const nxt=taxStages(Y).find(x=>!x.done);if(nxt&&nxt.k!==prevK)goStage(nxt.k);else rr()};
-  el.querySelectorAll("[data-txo]").forEach(b=>b.onclick=()=>{const k=b.dataset.txo,s=b.closest(".txs");TXO[k]=!(s&&s.classList.contains("open"));rr()});
-  el.querySelectorAll("[data-ty]").forEach(b=>b.onclick=()=>{el.dataset.ty=b.dataset.ty;for(const k in TXO)delete TXO[k];rr()});
-  el.querySelectorAll("[data-fst]").forEach(b=>b.onclick=()=>{sit.fst=b.dataset.fst;saveLocal();rr()});
-  el.querySelectorAll("[data-sit]").forEach(b=>b.onclick=()=>{const k=b.dataset.sit;sit[k]=!sit[k];b.classList.toggle("on",!!sit[k]);saveLocal()});
-  const so=el.querySelector("#txSitOk");if(so)so.onclick=()=>{st.sitDone=true;save();toast("Ta liste est prête");afterDone("sit")};
-  const dok=el.querySelector("#txDepOk");if(dok)dok.onclick=()=>{st.depOk=true;save();notifSoon();afterDone("dep")};
-  const fok=el.querySelector("#txFormsOk");if(fok)fok.onclick=()=>{st.formsOk=true;save();afterDone("forms")};
-  const dsk=el.querySelector("#txDocSkip");if(dsk)dsk.onclick=()=>{st.docsSkip=true;save();afterDone("docs")};
-  const doneCheck=(k)=>{const was=taxStages(Y).find(x=>x.k===k);return was&&was.done};
-  el.querySelectorAll("[data-txd]").forEach(b=>b.onclick=()=>{flip(st.docs,b.dataset.txd);if(doneCheck("docs"))afterDone("docs")});
-  el.querySelectorAll("[data-txs2]").forEach(b=>b.onclick=()=>{const k=b.dataset.txs2;flip(st.steps,k);
-    if(k==="signer"&&st.steps.signer)setTimeout(()=>sheet(`<div class="confirm"><div class="au-big" style="font-size:34px">🎉</div><h3>Déclaration envoyée !</h3><p>Bravo. Ajoute l'accusé de réception juste en dessous : Zerly le garde pour toi et te prévient quand ton avis d'impôt arrive.</p><button class="primary" data-close>Super</button></div>`),200);
-    if(doneCheck("steps")&&!doneCheck("checks"))afterDone("steps");else if(doneCheck("sign"))afterDone("sign")});
-  el.querySelectorAll("[data-txc]").forEach(b=>b.onclick=()=>{flip(st.checks,b.dataset.txc);if(doneCheck("checks"))afterDone("checks")});
-  el.querySelectorAll("[data-txa]").forEach(b=>b.onclick=()=>flip(st.after,b.dataset.txa));
-  el.querySelectorAll("[data-txf]").forEach(b=>b.onclick=async e=>{e.stopPropagation();const k=b.dataset.txf;
-    if(await taxAttach(Y,k,b.dataset.kind,b.dataset.label)){const tgt=TAX_SIGN.some(x=>x[0]===k)?st.steps:TAX_AFTER.some(x=>x[0]===k)?st.after:st.docs;tgt[k]=true;save();notifSoon();rr()}});
-  el.querySelectorAll("[data-txgo]").forEach(b=>b.onclick=()=>goStage(b.dataset.txgo));
-  const dp=el.querySelector("#txDep");if(dp)dp.onclick=async()=>{const r=await formSheet("Ton département",[{k:"d",label:"Numéro du département",v:(S.profile||{}).dep||"",ph:"Ex : 69, 2A, 974",icon:"home",req:true,hint:"Il sert à trouver ta date limite de déclaration en ligne."}],"Enregistrer");if(!r)return;S.profile.dep=String(r.d).trim().toUpperCase().slice(0,3);save();notifSoon();rr()};
-  hydrateThumbs(el);
-  if(!el.dataset.rl){el.dataset.rl=1;ratesLoad().then(rr)}
-};
-// rappels et notifications des dates d'impôts (déclaration de l'année en cours)
-function taxReminders(){const Y=taxYear(),D=taxDates(Y),st=taxSt(Y),dl=taxDeadline(Y),t=todayISO(),out=[];
-  const signed=!!st.steps.signer,dep=(S.profile||{}).dep,yy=Y+1;
-  const push=(date,tag,title,body)=>out.push({date,tag:"tax:"+Y+":"+tag,title,body});
-  push(addDays(D.ouverture,-14),"prep",`Impôts ${yy} : prépare ta déclaration`,`Elle ouvre le ${longDate(D.ouverture)}. Zerly te dit quels documents rassembler.`);
-  push(D.ouverture,"open",`La déclaration de revenus ${yy} est ouverte`,`Zerly t'accompagne pas à pas : ouvre « Mes impôts ».`);
-  if(!signed){for(const [n,lab] of [[7,"plus qu'une semaine pour déclarer"],[2,"plus que 2 jours pour déclarer"],[0,"dernier jour pour déclarer"]])push(addDays(dl,-n),"dl"+n,`Impôts : ${lab}`,`Date limite ${dep?"pour ton département":"en ligne (départements 01 à 19)"} : ${longDate(dl)}.${dep?"":" Indique ton département dans « Mes impôts » pour avoir la bonne date."}`);
-    push(addDays(D.papier,-3),"papier",`Déclaration papier : date limite le ${longDate(D.papier)}`,`Seulement si tu déclares sur papier. En ligne, tu as jusqu'au ${longDate(dl)}.`)}
-  if(signed){push(D.avis,"avis","Ton avis d'impôt devrait être disponible",`Regarde dans ton espace impots.gouv.fr, et ajoute-le dans « Mes impôts ».`);
-    push(D.taux,"taux","Ton nouveau taux de prélèvement s'applique",`Vérifie-le sur ta prochaine fiche de paie ou dans ton espace impots.gouv.fr.`)}
-  return out.filter(x=>x.date>=addDays(t,-1))}
-
 /* ---------- Verrouillage (Face ID ou code) ---------- */
 const b64=a=>btoa(String.fromCharCode(...new Uint8Array(a))),ub64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 async function sha(s){const h=await crypto.subtle.digest("SHA-256",new TextEncoder().encode("zerly:"+s));return b64(h)}
@@ -5713,12 +5306,6 @@ function homeToolsHTML(){
   if(!(S.settings.hideTools||[]).includes("month")){const p=monthPlan();h+=`<button class="card hm-rav press" data-tool="month"><div><small>Reste à vivre</small><b class="num ${p.rav<0?"neg":""}">${eurTile(p.rav)}</b><span>${eurTile(p.perDay)} par jour jusqu'au ${dayMonth(p.until)}</span></div>${ring(Math.max(0,Math.min(1,p.days/31)),p.days,"jours")}</button>`}
   const b=budgetRows().slice(0,3);
   if(b.length)h+=`<div class="sec">Mes budgets <button data-tool="budgets">Tout voir</button></div>${budgetList(b)}`;
-  const CH=!(S.settings.hideTools||[]).includes("challenges")?(S.challenges||[]).filter(chalActive):[];
-  if(CH.length)h+=`<div class="sec">Mes défis <button data-tool="challenges">Tout voir</button></div><div class="group">${CH.slice(0,3).map(c=>{const st=challengeState(c);let sub="";
-    if(c.type==="save"||c.type==="s52"){const x=saveInfo(c);sub=x.done.includes(x.now)?`C'est fait pour ce ${x.unit} 👍`:`Aujourd'hui : ${eurTile(x.amt(x.now))} à mettre de côté`}
-    else if(c.type==="nospend")sub=st.ok?`Encore ${plural(Math.max(0,daysBetween(todayISO(),endOfMonth(c.ym+"-01"))),"jour")} à tenir`:"Raté ce mois-ci";
-    else sub=st.ok?`Encore ${eurTile(c.amt-st.s)} possibles`:`Dépassé de ${eurTile(st.s-c.amt)}`;
-    return `<button class="cell bud" data-chal="${c.id}">${icon(c.type==="save"||c.type==="s52"?"coins":catIcon(c.cat))}<span class="bd-t"><span class="bd-h"><span class="ck">${esc(chalName(c))}</span></span>${bar(Math.min(1,st.p),st.ok===false?"over":"")}<small>${sub}</small></span></button>`}).join("")}</div>`;
   return h;
 }
 
@@ -5907,22 +5494,15 @@ const isIOS=()=>/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platfo
 function notifState(){if(!("Notification" in window)||!("serviceWorker" in navigator))return isIOS()&&!isStandalone()?"install":"none";return Notification.permission}
 const notifOn=()=>!!(S.notif&&S.notif.on)&&notifState()==="granted";
 // ce que la personne veut recevoir, et quand
-const NOTIF_TYPES=[["chal","Défis","« Tu n'as pas encore mis tes 1 € de côté »…","flag",1],["wrap","Bilans du mois et de l'année","Le 1er du mois, quand ton bilan est prêt","spark",1],["pay","Prélèvements et abonnements","Avant chaque paiement prévu","repeat",1],["loan","Échéances de prêt","Avant chaque mensualité","bank",1],["inc","Rentrées d'argent","Salaire, remboursements prévus","in",0],["todo","Choses à faire","Sauvegarde, garanties, objectifs…","bell",1],["warn","Alertes","Découvert, dépenses en hausse…","alert",1],["tax","Impôts","Ouverture de la déclaration, date limite, avis d'impôt","file",1],["good","Bonnes nouvelles et conseils","Quand tu fais mieux que d'habitude","spark",0]];
+const NOTIF_TYPES=[["wrap","Bilans du mois et de l'année","Le 1er du mois, quand ton bilan est prêt","spark",1],["pay","Prélèvements et abonnements","Avant chaque paiement prévu","repeat",1],["loan","Échéances de prêt","Avant chaque mensualité","bank",1],["inc","Rentrées d'argent","Salaire, remboursements prévus","in",0],["todo","Choses à faire","Sauvegarde, garanties, objectifs…","bell",1],["warn","Alertes","Découvert, dépenses en hausse…","alert",1],["good","Bonnes nouvelles et conseils","Quand tu fais mieux que d'habitude","spark",0]];
 const nset=()=>{const n=S.notif=S.notif||{};n.types=Object.assign(Object.fromEntries(NOTIF_TYPES.map(t=>[t[0],!!t[4]])),n.types||{});if(n.hour==null)n.hour=9;if(n.before==null)n.before=1;return n};
 // ce que Zerly annonce : les rappels du jour (chaque jour tant qu'ils sont là) et la veille de chaque paiement
 function notifQueue(){
   const N=nset(),T=N.types,h=N.hour,bf=N.before,t=todayISO(),end=addDays(t,16),out=[];
   const when=d=>bf===0?"Aujourd'hui":bf===1?"Demain":bf===2?"Après-demain":"Dans "+bf+" jours";
   const wkd=d=>{const x=pd(d).getDay();return x===0||x===6};
-  // impôts : ouverture, date limite (selon ton département), avis d'impôt…
-  if(T.tax)for(const r of taxReminders())if(r.date>=t)out.push({date:r.date,hour:h,tag:r.tag,title:r.title,body:r.body});
-  for(const x of insights().filter(x=>!/^Demain :/.test(x.title)&&!/^wrap/.test(x.k)&&!/^tax:/.test(x.k))){const ty=x.lvl==="todo"?"todo":x.lvl==="warn"?"warn":(x.lvl==="good"||x.lvl==="tip")?"good":null;
+  for(const x of insights().filter(x=>!/^Demain :/.test(x.title)&&!/^wrap/.test(x.k))){const ty=x.lvl==="todo"?"todo":x.lvl==="warn"?"warn":(x.lvl==="good"||x.lvl==="tip")?"good":null;
     if(!ty||!T[ty]||(N.noWeekend&&wkd(t)))continue;out.push({date:t,hour:h,tag:"rm:"+x.k,title:x.title,body:x.text})}
-  // défis en cours
-  if(T.chal)for(const c of (S.challenges||[]).filter(chalActive)){
-    if(c.type==="save"||c.type==="s52"){const x=saveInfo(c);if(!x.done.includes(x.now))out.push({date:t,hour:h,tag:"chal:"+c.id+":"+x.now,title:x.wk?"Défi de la semaine":"Défi du jour",body:`Tu n'as pas encore mis tes ${eurTile(x.amt(x.now))} de côté ${x.wk?"cette semaine":"aujourd'hui"} pour « ${chalName(c)} ».`})}
-    else{const st=challengeState(c);if(c.type==="nospend"&&st.ok)out.push({date:t,hour:h,tag:"chal:"+c.id,title:chalName(c),body:`Encore ${plural(Math.max(0,daysBetween(t,endOfMonth(c.ym+"-01"))),"jour")} à tenir. ${motivToday()}`});
-      else if(c.type==="cap"&&st.ok&&st.p>=.8)out.push({date:t,hour:h,tag:"chal:"+c.id+":80",title:chalName(c),body:`Attention : tu as déjà utilisé ${Math.round(st.p*100)} % de ton plafond.`})}}
   // bilans : le 1er du mois (et le 1er janvier pour l'année)
   if(T.wrap){const nx=addMonths(t.slice(0,7)+"-01",1),pm=t.slice(0,7);
     const lmK=addMonths(t.slice(0,7)+"-01",-1).slice(0,7);if(t.slice(8)==="01"&&!(S.wrapSeen||{})["m:"+lmK])out.push({date:t,hour:h,tag:"wrap:m:"+lmK,title:`Ton bilan ${deM(MONTHS[+lmK.slice(5)-1])} est disponible`,body:"Ne passe pas à côté : découvre comment s'est passé ton mois."});

@@ -1,5 +1,5 @@
 // Zerly : s'ouvre depuis le cache (sans internet) et se met à jour en arrière-plan
-const V="zerly-local-v10.0.1";
+const V="zerly-local-v10.1";
 const FILES=["./","./index.html","./manifest.webmanifest","./icon-180.png","./icon-192.png","./icon-512.png","./confidentialite.html","./cookies.html","./conditions.html","./mentions-legales.html","./accessibilite.html"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES).then(()=>c.addAll(["./lib/pdfjs/pdf.min.js","./lib/pdfjs/pdf.worker.min.js"]).catch(()=>{}))).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>/^zerly/.test(k)&&k!==V&&k!=="zerly-notif").map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
